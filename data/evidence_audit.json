@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-11-29T01:45:46+00:00",
+    "generated_at": "2026-11-29T13:31:30+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -182,13 +182,13 @@
       "fingerprint": "c23f2e4d3ed43a4c36e83d73"
     },
     {
-      "id": "rss-073b49d2435cb7556ac0d6",
+      "id": "rss-a377fa52c9ffff6fe597ce",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "category": "科技",
-      "published_at": "2026-11-28T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
+      "published_at": "2026-11-29T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d11471aca978972f88d57bf7"
+      "fingerprint": "9b65b592143ea8f1a8427707"
     },
     {
       "id": "rss-bb9da84a9c3c24b4f74859",

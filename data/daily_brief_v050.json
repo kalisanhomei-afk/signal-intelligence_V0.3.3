@@ -1,11 +1,11 @@
 {
   "meta": {
     "version": "0.5.0",
-    "generated_at": "2026-11-29T01:45:50+00:00",
+    "generated_at": "2026-11-29T13:31:34+00:00",
     "type": "daily_review_candidates_not_a_news_brief",
     "rights_scope": "descriptive_public_metadata_only",
     "input_mode": "official_metadata",
-    "source_last_success_at": "2026-11-29T01:45:35+00:00",
+    "source_last_success_at": "2026-11-29T13:31:16+00:00",
     "source_age_hours": 0.0,
     "stale_source": false,
     "review_window_hours": 72,
@@ -27,6 +27,22 @@
     "notice": "這是近72小時可溯源元資料的「選讀候選」，非查證新聞、非全球重大事件排行、非投資建議；來源缺口與時效限制不可由 AI 補寫。"
   },
   "items": [
+    {
+      "id": "rss-a377fa52c9ffff6fe597ce",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
+      "published_at": "2026-11-29T05:05:00+00:00",
+      "category": "科技",
+      "source_kind": "official",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "importance_assessed": false,
+      "independent_confirmation": false,
+      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
+    },
     {
       "id": "rss-073b49d2435cb7556ac0d6",
       "source_id": "nasa-news",
@@ -52,22 +68,6 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
       "published_at": "2026-11-27T23:00:00+00:00",
       "category": "政治",
-      "source_kind": "official",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "importance_assessed": false,
-      "independent_confirmation": false,
-      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
-    },
-    {
-      "id": "rss-1380af4ce3b5ec939865d5",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
-      "published_at": "2026-11-27T15:01:00+00:00",
-      "category": "科技",
       "source_kind": "official",
       "evidence_level": "M0",
       "verification_status": "未查證",
