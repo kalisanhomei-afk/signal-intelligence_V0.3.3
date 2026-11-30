@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "0.4.0",
-    "generated_at": "2026-11-29T13:31:30+00:00",
-    "source_last_success_at": "2026-11-29T13:31:16+00:00",
+    "generated_at": "2026-11-30T01:52:36+00:00",
+    "source_last_success_at": "2026-11-30T01:52:29+00:00",
     "source_status": "healthy",
     "mode": "rules_only",
     "analysis_request": "disabled",
@@ -167,16 +167,16 @@
       "review_required": true
     },
     {
-      "id": "rss-a377fa52c9ffff6fe597ce",
+      "id": "rss-c9102bce3d8c2e6d34a2cb",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
       "source": "NASA｜News & Technology",
       "source_kind": "official",
       "category": "科技",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "published_at": "2026-11-29T05:05:00+00:00",
-      "fingerprint": "16c1db5559fe6a6b41fcc05e",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "published_at": "2026-11-29T20:17:39+00:00",
+      "fingerprint": "d48ee2629f89815cea984d18",
       "triage_priority": "一般候選",
       "analysis_mode": "rules_only",
       "zh_title": null,
