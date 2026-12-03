@@ -2,19 +2,155 @@
   "meta": {
     "version": "0.3.4",
     "mode": "official_metadata",
-    "generated_at": "2026-12-02T14:46:35+00:00",
-    "last_attempt_at": "2026-12-02T14:46:35+00:00",
-    "last_success_at": "2026-12-02T14:46:35+00:00",
+    "generated_at": "2026-12-03T03:00:33+00:00",
+    "last_attempt_at": "2026-12-03T03:00:33+00:00",
+    "last_success_at": "2026-12-03T03:00:33+00:00",
     "successful_sources": 8,
     "source_count": 8,
     "status": "healthy",
-    "new_items_in_run": 46,
+    "new_items_in_run": 8,
     "item_count": 420,
     "retention_days": 45,
     "rights_scope": "descriptive_public_metadata_only",
     "note": "僅公開公告或研究的描述性元資料；不代表全文被查證、來源互為獨立證據，亦非 AI 精選。"
   },
   "items": [
+    {
+      "id": "rss-63ec58b9893928f23176b0",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-02T20:22:56+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-ede2cc708968d03cd4d1c7",
+      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+      "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-02T19:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-5f8c2940084fbd70a587e3",
+      "title": "Approach Above Africa",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-02T18:18:09+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-3b2248552b1b11fe505618",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-02T17:55:37+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-01191b2fef3fb29f8322da",
+      "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-02T17:44:48+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-943e821953b84fdbf54070",
+      "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-02T17:38:44+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-dd2362fa3babc771e91e85",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-02T17:04:56+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
+    {
+      "id": "rss-e10db3f4c73c42d66b3a88",
+      "title": "Bond-breaking reactions have a surprising preference for loops",
+      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-03T03:00:33+00:00",
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
+    },
     {
       "id": "rss-9c2c71cbe292d46b56f583",
       "title": "Nevada relies on neighboring states for its transport fuels",
@@ -30,7 +166,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -47,7 +183,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-180ef4673b41e369b01109",
@@ -64,7 +200,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-0fb74c6c42b913db89d985",
@@ -81,7 +217,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-2f096f057840bae46385d0",
@@ -98,7 +234,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-772d256b894fc6e464c954",
@@ -115,7 +251,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-9f8755e77576d9539bc8bb",
@@ -132,7 +268,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-582c16210a633aa1049b37",
@@ -149,7 +285,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-a46af27ccd0d5a097a15af",
@@ -166,7 +302,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-e399679bb8ba4da5150413",
@@ -183,7 +319,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-8e62b16d9087d3a39f808e",
@@ -200,7 +336,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-e4e5472df3e22acab39d0b",
@@ -217,7 +353,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-d398b290ba33cbd46c92f4",
@@ -234,7 +370,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-d08ceda4aa9a09ecab9d89",
@@ -251,7 +387,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-ccf11e1dee3b2f3cdaef74",
@@ -268,7 +404,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-cb7444581a13269fdb66c7",
@@ -285,7 +421,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-c921e88872496aa27d22bd",
@@ -302,7 +438,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-c20d3bde42807926a70c05",
@@ -319,7 +455,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-b8dbb578a9698d435b5b41",
@@ -336,7 +472,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-ab73cf5116970a28604b6c",
@@ -353,7 +489,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-a5121d986d0c44f8c8a689",
@@ -370,7 +506,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-9b0ed09ab4fcc5613472b3",
@@ -387,7 +523,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-995136cc5432aefb2a9c74",
@@ -404,7 +540,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-97c60f085e84e4bf0b482c",
@@ -421,7 +557,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-8c50b72b88f99a3e9e6ab7",
@@ -438,7 +574,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-85699ac20c7893a3e77074",
@@ -455,7 +591,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-7f7cb91227614b6e45af29",
@@ -472,7 +608,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-7a3e764185f811b42e8d05",
@@ -489,7 +625,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-78f98fd8f6480ecbda81f6",
@@ -506,7 +642,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-733ab663b5c6716b5b65b5",
@@ -523,7 +659,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-60b3550d2bafff1d884459",
@@ -540,7 +676,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-4e7cf3bf0d2be2a7900b4b",
@@ -557,7 +693,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-4ba833ca758c43d69ee17d",
@@ -574,7 +710,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-3f775c518acab10f2b51d0",
@@ -591,7 +727,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-3b6f1187f5dc401c09143d",
@@ -608,7 +744,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-36876a11e431da2c22687b",
@@ -625,7 +761,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-294b293cb5d392d0ce941e",
@@ -642,7 +778,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-234cbbf7f11d32eb711f47",
@@ -659,7 +795,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-20ead2cfa76e8104502ad0",
@@ -676,7 +812,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-1f3bac79cc9b8e7773f44c",
@@ -693,7 +829,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-1ad292a700d4de6bc790b7",
@@ -710,7 +846,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-1110e383dd7aef834938b0",
@@ -727,7 +863,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-04be48ca1d65dffc63ad2e",
@@ -744,7 +880,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-a06e88abe545867f606e70",
@@ -761,7 +897,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-961835e704a8f5e5e0f877",
@@ -812,7 +948,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-e749e139d9a21d1af4113b",
@@ -829,7 +965,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-a78d2b622948e4197d9900",
@@ -846,7 +982,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-adf3e56cedcfaea5aec79e",
@@ -863,7 +999,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-fe37be58d3b810d128a06c",
@@ -880,7 +1016,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-f5bce047325f3028ef8bb1",
@@ -965,7 +1101,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-7f566d8212b57d5318e301",
@@ -1118,7 +1254,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-ffce0df4ad39eeca5116ef",
@@ -1237,7 +1373,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-c754b5cf36e687038ff7a9",
@@ -1781,7 +1917,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T02:29:12+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-e1c851980f9d4079151bf0",
@@ -1849,7 +1985,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T02:29:12+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-3eb230ab9525af94c10a4d",
@@ -2325,7 +2461,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-8d3bc739ec523530bbeb20",
@@ -2733,7 +2869,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-28T01:46:56+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-1a373660326a8393d400c5",
@@ -2784,7 +2920,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-27T13:45:00+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-ae1170a006ae83d9ea2817",
@@ -3617,7 +3753,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-26T01:49:19+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-7de0a1b7a4c00779ae8368",
@@ -3668,7 +3804,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-0da214c6b578ac70f20a99",
@@ -3702,7 +3838,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T13:48:27+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-4277ab8b356914d426eefc",
@@ -3719,7 +3855,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T13:48:27+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-bee022b3e11141226ce42d",
@@ -4450,7 +4586,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-662dd4090d4d9ea8679e02",
@@ -4501,7 +4637,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-27090de69021019fb8538e",
@@ -4552,7 +4688,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-5537990aaf6ac13bad6954",
@@ -4620,7 +4756,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-1596b13439fe8ac3da81b2",
@@ -5402,7 +5538,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-24T01:44:52+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-9999323999cb508ed8ca31",
@@ -5419,7 +5555,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-24T01:44:52+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-5c819f3a876f4006c92879",
@@ -5555,7 +5691,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-23T13:50:18+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-dae9992927e484967efc65",
@@ -6388,7 +6524,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-21T01:42:13+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-146e3617066e39bdcafbee",
@@ -6490,7 +6626,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-12-02T14:46:35+00:00"
+      "last_seen_at": "2026-12-03T03:00:33+00:00"
     },
     {
       "id": "rss-6991bf5bfefdfe9246a867",
@@ -7018,142 +7154,6 @@
       "summary": null,
       "first_seen_at": "2026-11-20T13:41:46+00:00",
       "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-65c64d5dc7ff5c5b7a67e5",
-      "title": "Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback",
-      "url": "https://arxiv.org/abs/2611.25005",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-627e249fd87b7337021a3f",
-      "title": "Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation",
-      "url": "https://arxiv.org/abs/2611.25366",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-60a8483c9384843164e35b",
-      "title": "Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans",
-      "url": "https://arxiv.org/abs/2611.25243",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-5bd812d1ea646250dadd2d",
-      "title": "BuggyMLE: Scaling Machine Learning Engineering Difficulty with Bug Injection",
-      "url": "https://arxiv.org/abs/2611.25088",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-5597d4fc8cda207aa888f2",
-      "title": "Closing the Analyze-to-Design Gap: An Authorization-Bounded Agent for Self-Driving Laboratories",
-      "url": "https://arxiv.org/abs/2611.25043",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-528f4d1c82bd22be46e5ae",
-      "title": "EverydayBench: Evaluating Satisfactory Completion of Live User-Facing Digital Work",
-      "url": "https://arxiv.org/abs/2611.25146",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-527d63fc8a52047f2b3fab",
-      "title": "CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior",
-      "url": "https://arxiv.org/abs/2611.25109",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
-    },
-    {
-      "id": "rss-3bd12417e22046f3819cd3",
-      "title": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation",
-      "url": "https://arxiv.org/abs/2611.25105",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-20T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-20T13:41:46+00:00",
-      "last_seen_at": "2026-11-21T01:42:13+00:00"
     }
   ],
   "sources": [
@@ -7166,9 +7166,9 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 107,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 110,
       "evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
     },
     {
@@ -7180,9 +7180,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 220,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 55,
       "evidence_url": "https://www.bea.gov/help/faq/147"
     },
     {
@@ -7194,9 +7194,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 224,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 82,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7208,9 +7208,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 114,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 117,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7222,9 +7222,9 @@
       "ok": true,
       "count": 13,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 166,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 54,
       "evidence_url": "https://www.eia.gov/TODAYINENERGY/about.php"
     },
     {
@@ -7236,9 +7236,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 148,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 33,
       "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
@@ -7250,9 +7250,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 2699,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 365,
       "evidence_url": "https://commission.europa.eu/legal-notice_en"
     },
     {
@@ -7264,9 +7264,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-02T14:46:35+00:00",
-      "last_success_at": "2026-12-02T14:46:35+00:00",
-      "latency_ms": 104,
+      "last_attempt_at": "2026-12-03T03:00:33+00:00",
+      "last_success_at": "2026-12-03T03:00:33+00:00",
+      "latency_ms": 41,
       "evidence_url": "https://news.mit.edu/terms-of-use"
     }
   ]
