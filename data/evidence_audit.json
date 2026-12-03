@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-03T03:00:39+00:00",
+    "generated_at": "2026-12-03T14:49:32+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-e4e5472df3e22acab39d0b",
+      "id": "rss-fe1998799ea07f1c214762",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "A Miniature Hybrid-Actuated Soft Manipulator with FBG-Based Shape Sensing for Confined Medical Procedures",
+      "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
       "category": "知識",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.00278",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.02941",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "905f3cf0f359209c9bf80004"
+      "fingerprint": "40f005e6fea2d588cca3a9f0"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -107,13 +107,13 @@
       "fingerprint": "2e77fc24aa7db12aa6a204d2"
     },
     {
-      "id": "rss-01191b2fef3fb29f8322da",
+      "id": "rss-d702800178331a8171f078",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Speech by Commissioner Várhelyi at the European Life Sciences Conference 2026",
+      "title": "Speech by Commissioner Lahbib at the UNRWA Advisory Commission",
       "category": "政治",
-      "published_at": "2026-12-02T17:44:48+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2672",
+      "published_at": "2026-12-03T12:10:36+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2685",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d7c2f78575a30cf6741c7355"
+      "fingerprint": "560dc3a0291121adebc13282"
     },
     {
       "id": "rss-ee53adbaa022cb629b983f",
@@ -157,13 +157,13 @@
       "fingerprint": "7acde2895879aa2a71fb7146"
     },
     {
-      "id": "rss-ede2cc708968d03cd4d1c7",
+      "id": "rss-532ac3ecca23dc2d1bdc7e",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+      "title": "Exploring the “quality of life” factor in drug development",
       "category": "科技",
-      "published_at": "2026-12-02T19:00:00+00:00",
-      "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "url": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -179,16 +179,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "0f65f2ba2b63611de0ffecd0"
+      "fingerprint": "edc5dc7fdfdf07826fd0d408"
     },
     {
-      "id": "rss-63ec58b9893928f23176b0",
+      "id": "rss-665f6ec4e5c3c41cfe0683",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
       "category": "科技",
-      "published_at": "2026-12-02T20:22:56+00:00",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+      "published_at": "2026-12-03T07:56:43+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "6cb847c35e2657f042d5c0f1"
+      "fingerprint": "0e4ca8b64f551d92fe44b419"
     },
     {
-      "id": "rss-d398b290ba33cbd46c92f4",
-      "source_id": "arxiv-ai",
+      "id": "rss-fc2ef133faf92b18fe358e",
+      "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Implementation Matters in Monitorability Evaluations",
+      "title": "How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings",
       "category": "知識",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.00347",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.02469",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7401f8efd2030cb295fa0980"
+      "fingerprint": "00adbc21a10a7bc6a6bdb21c"
     },
     {
       "id": "rss-6830aad901d1c5d7f55124",
@@ -282,13 +282,13 @@
       "fingerprint": "89e506720be0ca38b07aaf96"
     },
     {
-      "id": "rss-943e821953b84fdbf54070",
+      "id": "rss-a03d7fa9d3b4ad377a76ca",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by President von der Leyen at the European Tech Creators Summit",
+      "title": "Speech by Commissioner Serafin during the Warsaw European Conversation 2026 - Brussels Edition",
       "category": "政治",
-      "published_at": "2026-12-02T17:38:44+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2671",
+      "published_at": "2026-12-03T11:35:51+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2684",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,16 +304,16 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7b88e56fa44fc566ec4da009"
+      "fingerprint": "a5a16b754481448fdb72453a"
     },
     {
-      "id": "rss-e10db3f4c73c42d66b3a88",
+      "id": "rss-ede2cc708968d03cd4d1c7",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Bond-breaking reactions have a surprising preference for loops",
+      "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
       "category": "科技",
-      "published_at": "2026-12-02T16:00:00+00:00",
-      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "published_at": "2026-12-02T19:00:00+00:00",
+      "url": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -329,7 +329,7 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "fed1f406d932f462ba526093"
+      "fingerprint": "0f65f2ba2b63611de0ffecd0"
     }
   ]
 }
