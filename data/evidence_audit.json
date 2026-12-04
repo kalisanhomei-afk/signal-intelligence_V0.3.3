@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-04T02:48:29+00:00",
+    "generated_at": "2026-12-04T13:46:31+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-fe1998799ea07f1c214762",
+      "id": "rss-ff78a6cc32cebc20170917",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
+      "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
       "category": "知識",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.02941",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.04842",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "40f005e6fea2d588cca3a9f0"
+      "fingerprint": "7a64e3dfe9d7d59260699d4d"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -107,13 +107,13 @@
       "fingerprint": "4a37c6cf010effce9e431309"
     },
     {
-      "id": "rss-f84f3e1cb31f7cda32c55c",
+      "id": "rss-1221714643bc32a3228493",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+      "title": "Commissioner Hansen's remarks at the 9th European Food Security Crisis preparedness and response Mechanism (EFSCM) Focus meeting on the feed market situation",
       "category": "政治",
-      "published_at": "2026-12-03T19:49:39+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+      "published_at": "2026-12-04T12:15:22+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d9309021a423e182cc7e409c"
+      "fingerprint": "2db0bac037ace2b10ca72709"
     },
     {
       "id": "rss-ee53adbaa022cb629b983f",
@@ -182,13 +182,13 @@
       "fingerprint": "00a47d6ac08e9b15024c8b54"
     },
     {
-      "id": "rss-9e6db592ef0fb226d8294c",
+      "id": "rss-727734fc3b0020e4a7fe51",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
       "category": "科技",
-      "published_at": "2026-12-03T21:14:28+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years",
+      "published_at": "2026-12-04T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "ced1b1d79224089bb3e8b2ad"
+      "fingerprint": "ae69fcf439ab5088839c4c44"
     },
     {
-      "id": "rss-fc2ef133faf92b18fe358e",
-      "source_id": "arxiv-robotics",
+      "id": "rss-ff45f87e18cc3e5a0496b8",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings",
+      "title": "A Game-Integrated On-Device Gaming Assistant",
       "category": "知識",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.02469",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.04595",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "00adbc21a10a7bc6a6bdb21c"
+      "fingerprint": "a6ba9236f386aeb78bd6c049"
     },
     {
       "id": "rss-6830aad901d1c5d7f55124",
@@ -282,13 +282,13 @@
       "fingerprint": "2e77fc24aa7db12aa6a204d2"
     },
     {
-      "id": "rss-6ea2710ac9bba0ca2336d2",
+      "id": "rss-4fcbf26f33ffe2cec0b1d9",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+      "title": "Daily News 04 / 12 / 2026",
       "category": "政治",
-      "published_at": "2026-12-03T19:43:16+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+      "published_at": "2026-12-04T10:21:41+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "adb6d93ac9f86b8fb7e556bc"
+      "fingerprint": "cfe5abb2dc70d4a92f5f26ab"
     },
     {
       "id": "rss-12d55e7e931a1f396931bb",
