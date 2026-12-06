@@ -1,8 +1,8 @@
 {
   "meta": {
     "version": "0.4.0",
-    "generated_at": "2026-12-05T13:37:02+00:00",
-    "source_last_success_at": "2026-12-05T13:36:56+00:00",
+    "generated_at": "2026-12-06T07:55:26+00:00",
+    "source_last_success_at": "2026-12-06T07:55:20+00:00",
     "source_status": "healthy",
     "mode": "rules_only",
     "analysis_request": "disabled",
@@ -167,16 +167,16 @@
       "review_required": true
     },
     {
-      "id": "rss-fd13117ea83fea802685cf",
+      "id": "rss-c53d85d8bb09bcc9858353",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
       "source": "NASA｜News & Technology",
       "source_kind": "official",
       "category": "科技",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
-      "published_at": "2026-12-05T05:05:00+00:00",
-      "fingerprint": "646dc6fa8425a47791a3c2b7",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
+      "published_at": "2026-12-06T05:05:00+00:00",
+      "fingerprint": "bdea34afad7d7aeb59ddc6a9",
       "triage_priority": "一般候選",
       "analysis_mode": "rules_only",
       "zh_title": null,

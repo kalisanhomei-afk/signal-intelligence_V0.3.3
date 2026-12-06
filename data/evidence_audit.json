@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-05T13:37:02+00:00",
+    "generated_at": "2026-12-06T07:55:26+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -182,13 +182,13 @@
       "fingerprint": "00a47d6ac08e9b15024c8b54"
     },
     {
-      "id": "rss-fd13117ea83fea802685cf",
+      "id": "rss-c53d85d8bb09bcc9858353",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "category": "科技",
-      "published_at": "2026-12-05T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+      "published_at": "2026-12-06T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "41d92b6f77cd7e1a5c124fa0"
+      "fingerprint": "e3c69135cc0ddb130dc13173"
     },
     {
       "id": "rss-ff45f87e18cc3e5a0496b8",
