@@ -2,19 +2,597 @@
   "meta": {
     "version": "0.3.4",
     "mode": "official_metadata",
-    "generated_at": "2026-12-06T20:46:03+00:00",
-    "last_attempt_at": "2026-12-06T20:46:03+00:00",
-    "last_success_at": "2026-12-06T20:46:03+00:00",
+    "generated_at": "2026-12-07T08:42:25+00:00",
+    "last_attempt_at": "2026-12-07T08:42:25+00:00",
+    "last_success_at": "2026-12-07T08:42:25+00:00",
     "successful_sources": 8,
     "source_count": 8,
     "status": "healthy",
-    "new_items_in_run": 0,
+    "new_items_in_run": 34,
     "item_count": 420,
     "retention_days": 45,
     "rights_scope": "descriptive_public_metadata_only",
     "note": "僅公開公告或研究的描述性元資料；不代表全文被查證、來源互為獨立證據，亦非 AI 精選。"
   },
   "items": [
+    {
+      "id": "rss-9c76933c89de94b3d3b7d8",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-07T05:05:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-f0e88b32843b50f862a063",
+      "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "url": "https://arxiv.org/abs/2612.06431",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-eecc466dfdd5758b78d32f",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-e72d6ab27c3d41b7bbbb11",
+      "title": "A Greener Anatahan",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-e326b8e50cfa1f285fcdef",
+      "title": "Discrete-Continuous Planning on Stratified Configuration Spaces",
+      "url": "https://arxiv.org/abs/2612.06656",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-dff7648d0c6aa951b9d9c7",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-dd3e7f39bebca90cf74b48",
+      "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+      "url": "https://arxiv.org/abs/2612.06391",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-d75808a65e42422b10dee0",
+      "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "url": "https://arxiv.org/abs/2612.06597",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-cca3c2a12a383e449051a6",
+      "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "url": "https://arxiv.org/abs/2612.06775",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-cb4e0e8607fcc4c88bd9ec",
+      "title": "PUFO: Proximal Utility-Guided Flow Optimization for High-Speed Visual Interception",
+      "url": "https://arxiv.org/abs/2612.06760",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-bad628424a3e23a21405b5",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-b7c11d96b79e7e1881c917",
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-b778888cdeae4502cdec4e",
+      "title": "World Model Predictive Safety Filtering",
+      "url": "https://arxiv.org/abs/2612.06735",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-b40c8ccfe5b2b1f48e2ea1",
+      "title": "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization",
+      "url": "https://arxiv.org/abs/2612.06850",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-8bf316793ece58b92a8b1e",
+      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.06747",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-7dbd5e93e67656f7b9e0d2",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-7da526aeedea492ff33602",
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-7c0543a2463a80ee5bd570",
+      "title": "$\\Phi$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+      "url": "https://arxiv.org/abs/2612.06836",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-7938aec44f9a62e7243f7e",
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "url": "https://arxiv.org/abs/2612.06435",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-766eecccafdfa6f374b0cf",
+      "title": "Learning to Catch a Rocket Booster with Residual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.06528",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-660c2b4af5f1955e31bcef",
+      "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.06802",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-5f3cbd3d40dac74f8b24af",
+      "title": "OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM",
+      "url": "https://arxiv.org/abs/2612.06509",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-5d34b4681a583189608852",
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06494",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-5c6c5cfd79058fa197ca64",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-5bf6ba9b9a78018f37f30a",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-4050fef6aa782a8672b8f9",
+      "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+      "url": "https://arxiv.org/abs/2612.06487",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-28cb7c7d959513e2be0e16",
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06496",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-27435c1723d03802f42b4a",
+      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "url": "https://arxiv.org/abs/2612.06546",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-244299f7afc145d07158c7",
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "url": "https://arxiv.org/abs/2612.06387",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-2053c92aa955ef95d874f1",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-110dc8fa8d91b2f4acbe48",
+      "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+      "url": "https://arxiv.org/abs/2612.06469",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-0c72f701bdbcc7947a1442",
+      "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+      "url": "https://arxiv.org/abs/2612.06860",
+      "source_id": "arxiv-robotics",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜機器人研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-0883d2ff28b187df0a40dd",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
+    {
+      "id": "rss-048148e135ef28fe2075e0",
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "url": "https://arxiv.org/abs/2612.06477",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "source": "arXiv｜人工智慧研究",
+      "category": "知識",
+      "source_kind": "research",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-07T08:42:25+00:00",
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
+    },
     {
       "id": "rss-c53d85d8bb09bcc9858353",
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -30,7 +608,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-06T07:55:20+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-fd13117ea83fea802685cf",
@@ -47,7 +625,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T13:36:56+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-0f1f535f85752bf983f9a6",
@@ -64,7 +642,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-6c73db2d61ef6595a0102f",
@@ -81,7 +659,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-557c787ac6207fb3a2221f",
@@ -98,7 +676,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-b7148c0a56c0235e690b0b",
@@ -115,7 +693,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-b66e635697c9358fa9132d",
@@ -132,7 +710,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-19c03abc2b91a942fc9d55",
@@ -149,7 +727,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-a0710df519979b09ad5121",
@@ -166,7 +744,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-05T01:55:30+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-1221714643bc32a3228493",
@@ -183,7 +761,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-4fcbf26f33ffe2cec0b1d9",
@@ -200,7 +778,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-5e9c153a154c74978a1c95",
@@ -217,7 +795,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-f8457562aaf4adbdd7c16a",
@@ -234,7 +812,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-6fad69db8217ea6081f430",
@@ -251,7 +829,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-033acef615908f5b8ba052",
@@ -268,7 +846,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-ea49489574cd041d0f15b4",
@@ -285,7 +863,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-e05a72a8609cfed07ce0dc",
@@ -319,7 +897,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-2538162f1c470ae3a7bd47",
@@ -336,7 +914,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T13:46:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-ff78a6cc32cebc20170917",
@@ -931,7 +1509,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-12d55e7e931a1f396931bb",
@@ -948,7 +1526,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-9e6db592ef0fb226d8294c",
@@ -1084,7 +1662,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-d702800178331a8171f078",
@@ -1713,7 +2291,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T14:49:25+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-496594eab05e582d787191",
@@ -1917,7 +2495,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T03:00:33+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-5f8c2940084fbd70a587e3",
@@ -2019,7 +2597,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T03:00:33+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-9c2c71cbe292d46b56f583",
@@ -2036,7 +2614,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -2053,7 +2631,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-180ef4673b41e369b01109",
@@ -2818,7 +3396,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-e749e139d9a21d1af4113b",
@@ -2835,7 +3413,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-a78d2b622948e4197d9900",
@@ -2971,7 +3549,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-7f566d8212b57d5318e301",
@@ -3243,7 +3821,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-c754b5cf36e687038ff7a9",
@@ -3787,7 +4365,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T02:29:12+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-e1c851980f9d4079151bf0",
@@ -3855,7 +4433,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T02:29:12+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-3eb230ab9525af94c10a4d",
@@ -4331,7 +4909,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-8d3bc739ec523530bbeb20",
@@ -4739,7 +5317,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-28T01:46:56+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-1a373660326a8393d400c5",
@@ -4790,7 +5368,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-27T13:45:00+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-ae1170a006ae83d9ea2817",
@@ -5623,7 +6201,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-26T01:49:19+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-7de0a1b7a4c00779ae8368",
@@ -5674,7 +6252,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-0da214c6b578ac70f20a99",
@@ -5708,7 +6286,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T13:48:27+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-4277ab8b356914d426eefc",
@@ -5725,7 +6303,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T13:48:27+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-bee022b3e11141226ce42d",
@@ -6456,7 +7034,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-662dd4090d4d9ea8679e02",
@@ -6507,7 +7085,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-27090de69021019fb8538e",
@@ -6558,7 +7136,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
+      "last_seen_at": "2026-12-07T08:42:25+00:00"
     },
     {
       "id": "rss-5537990aaf6ac13bad6954",
@@ -6576,584 +7154,6 @@
       "summary": null,
       "first_seen_at": "2026-11-25T01:49:34+00:00",
       "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-b427ca7eba574198c22ebc",
-      "title": "Speech by Commissioner Lahbib on the Humanitarian Situation in Gaza at the European Parliament",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2581",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T17:49:10+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-997c32e18231849ce5c281",
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-24T16:51:27+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-3e200d1afac1b497758199",
-      "title": "What if excess renewable energy could power new industrial processes?",
-      "url": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-      "source_id": "mit-research",
-      "publisher_id": "mit_news",
-      "source": "MIT News｜研究與創新",
-      "category": "科技",
-      "source_kind": "institutional_news",
-      "published_at": "2026-11-24T16:30:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-12-06T20:46:03+00:00"
-    },
-    {
-      "id": "rss-1596b13439fe8ac3da81b2",
-      "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
-      "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-24T15:44:38+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-cc8b54886f18cda257797f",
-      "title": "Daily News 24/ 11 / 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2578",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T14:25:28+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-9818fa53e9cbf6bed7bee1",
-      "title": "Joint statement by the Commission and the High Representative ahead of the International Day for the Elimination of Violence against Women",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2577",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T14:21:29+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-85a88fce93d56ba5f38a31",
-      "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
-      "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-24T13:58:28+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T13:48:27+00:00"
-    },
-    {
-      "id": "rss-bbe7b4a20fbb3ed4f98937",
-      "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2575",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T12:56:50+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-ffda449c829931acbb1fa7",
-      "title": "Statement by Commissioner Dombrovskis presenting the European Semester Autumn Package at the European Parliament",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2571",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T12:26:20+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-16b9e40e14796284d3ce4f",
-      "title": "Remarks by Executive Vice-President Mînzatu and Commissioner Dombrovskis on the 2027 European Semester Autumn package",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2572",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T12:14:45+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-49c6eca10cdbe202905f96",
-      "title": "Speech by Executive Vice-President Teresa Ribera at College of Europe, Natolin, Poland",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2570",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-24T09:42:38+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-5362c14e3ea77a60a15295",
-      "title": "APOD: 2026 November 24 – Galaxies Battle in the NGC 7771 Group",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-24T05:05:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-2c49d7a1cab0315346ad4c",
-      "title": "Eruption Extends Iwo Jima’s Beach",
-      "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-24T05:01:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-25T01:49:34+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-fd047a28a2a126735f4dc7",
-      "title": "Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies",
-      "url": "https://arxiv.org/abs/2611.28308",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-fbba2b66cd07b987e3c6d3",
-      "title": "FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference",
-      "url": "https://arxiv.org/abs/2611.28256",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-f75fae4b8e87b23d807146",
-      "title": "INSEP: Refusal-Direction Inseparability as a Defense Against Abliteration",
-      "url": "https://arxiv.org/abs/2611.28314",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-f677991c207d8735ff4e5b",
-      "title": "GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction",
-      "url": "https://arxiv.org/abs/2611.28295",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-f6198759e5cbb82897fa21",
-      "title": "Occupancy Planar Patch: Incremental Probabilistic Bounded-Plane Reconstruction from LiDAR Data",
-      "url": "https://arxiv.org/abs/2611.28403",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-f03f6c4a2d950efa045df6",
-      "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling",
-      "url": "https://arxiv.org/abs/2611.28239",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-e9bf8f0517c6beaaef3227",
-      "title": "Temporal Logic Tensor Networks: Foundations of Temporal Reasoning in Neural Networks",
-      "url": "https://arxiv.org/abs/2611.28277",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-e353932dba5e76a5b7e9dc",
-      "title": "5G NR Sensing of Robotic Arm Motion in Indoor Factory Environments",
-      "url": "https://arxiv.org/abs/2611.28053",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-e325c64a324d32dc9d7c26",
-      "title": "A Hybrid Multi-Goal Path Planning Framework for Powered Wheelchairs in Dynamic Environments: From Simulation to Real-World Validation",
-      "url": "https://arxiv.org/abs/2611.28394",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-cd220cd4fc6c348433ab54",
-      "title": "When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents",
-      "url": "https://arxiv.org/abs/2611.28341",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-b8c785244551a18d5e33b2",
-      "title": "Neural Fidelity Calibration: Turning Field Anomalies into Simulation Fine-Tuning",
-      "url": "https://arxiv.org/abs/2611.28260",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-ad51d11492b83ee91069ea",
-      "title": "Knowing What You Carry: Scalable Physics-Anchored World Models for Robotic Planning with Liquid Payloads",
-      "url": "https://arxiv.org/abs/2611.28387",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-9647319db7c1d65a0e2f5a",
-      "title": "Intervention-Robust VLA: Diverse Demonstrations for Robot Deployment with Safety Filters",
-      "url": "https://arxiv.org/abs/2611.28289",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-86a93d95bff81a7127354f",
-      "title": "Lifted Multiple Shooting for Parallel-in-Time Contact-Rich Trajectory Optimization",
-      "url": "https://arxiv.org/abs/2611.28512",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-80252a7c576e94b8c5682d",
-      "title": "ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play",
-      "url": "https://arxiv.org/abs/2611.28411",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-70f1621b9f246cd8ce2a56",
-      "title": "Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers",
-      "url": "https://arxiv.org/abs/2611.28285",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-6ab05749e464152fa46aeb",
-      "title": "Belief-Driven Quantum Magnetometer Control for GPS-Denied Navigation",
-      "url": "https://arxiv.org/abs/2611.28416",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-5fdbb2793f333610459f71",
-      "title": "MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science",
-      "url": "https://arxiv.org/abs/2611.28324",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-5f8e1aab0c8b394effd3cc",
-      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-      "url": "https://arxiv.org/abs/2611.28244",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-5ba760675971126dd06416",
-      "title": "Decision models for UAVBench and the viability of edge deployment",
-      "url": "https://arxiv.org/abs/2611.28331",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
-    },
-    {
-      "id": "rss-4a7944a6b20a53a7738df5",
-      "title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
-      "url": "https://arxiv.org/abs/2611.28202",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-24T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-24T13:44:30+00:00",
-      "last_seen_at": "2026-11-25T01:49:34+00:00"
     }
   ],
   "sources": [
@@ -7166,9 +7166,9 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 76,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 102,
       "evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
     },
     {
@@ -7180,9 +7180,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 389,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 286,
       "evidence_url": "https://www.bea.gov/help/faq/147"
     },
     {
@@ -7192,11 +7192,11 @@
       "source_kind": "research",
       "category": "知識",
       "ok": true,
-      "count": 0,
+      "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 75,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 231,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7206,11 +7206,11 @@
       "source_kind": "research",
       "category": "知識",
       "ok": true,
-      "count": 0,
+      "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 42,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 102,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7222,9 +7222,9 @@
       "ok": true,
       "count": 14,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 136,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 170,
       "evidence_url": "https://www.eia.gov/TODAYINENERGY/about.php"
     },
     {
@@ -7236,9 +7236,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 107,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 307,
       "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
@@ -7250,9 +7250,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 512,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 435,
       "evidence_url": "https://commission.europa.eu/legal-notice_en"
     },
     {
@@ -7264,9 +7264,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-06T20:46:03+00:00",
-      "last_success_at": "2026-12-06T20:46:03+00:00",
-      "latency_ms": 107,
+      "last_attempt_at": "2026-12-07T08:42:25+00:00",
+      "last_success_at": "2026-12-07T08:42:25+00:00",
+      "latency_ms": 108,
       "evidence_url": "https://news.mit.edu/terms-of-use"
     }
   ]

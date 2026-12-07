@@ -2,12 +2,12 @@
   "meta": {
     "version": "0.5.2a",
     "type": "publication_date_quality_only",
-    "generated_at": "2026-12-06T20:46:08+00:00",
+    "generated_at": "2026-12-07T08:42:30+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "total_checked": 420,
     "counts": {
-      "recent_7_days": 271,
-      "older_than_7_days": 149,
+      "recent_7_days": 266,
+      "older_than_7_days": 154,
       "missing_date": 0,
       "future_date": 0
     },

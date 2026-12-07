@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-06T20:46:10+00:00",
+    "generated_at": "2026-12-07T08:42:31+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-ff78a6cc32cebc20170917",
+      "id": "rss-f0e88b32843b50f862a063",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Learning Visual Navigation Policies through Differentiable Motion Prediction",
+      "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
       "category": "知識",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.04842",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.06431",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7a64e3dfe9d7d59260699d4d"
+      "fingerprint": "293bd91202c1627f34d4f6e3"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -182,13 +182,13 @@
       "fingerprint": "00a47d6ac08e9b15024c8b54"
     },
     {
-      "id": "rss-c53d85d8bb09bcc9858353",
+      "id": "rss-9c76933c89de94b3d3b7d8",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
       "category": "科技",
-      "published_at": "2026-12-06T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
+      "published_at": "2026-12-07T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "e3c69135cc0ddb130dc13173"
+      "fingerprint": "a4db703252ce73a924db0233"
     },
     {
-      "id": "rss-ff45f87e18cc3e5a0496b8",
+      "id": "rss-eecc466dfdd5758b78d32f",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "A Game-Integrated On-Device Gaming Assistant",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
       "category": "知識",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.04595",
+      "published_at": "2026-12-07T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.06334",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a6ba9236f386aeb78bd6c049"
+      "fingerprint": "8b05fcdc64d8ee07b3cafa77"
     },
     {
       "id": "rss-6830aad901d1c5d7f55124",
