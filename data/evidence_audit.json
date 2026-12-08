@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-08T02:24:47+00:00",
+    "generated_at": "2026-12-08T23:40:37+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -31,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-f0e88b32843b50f862a063",
+      "id": "rss-f832f58767a8e3201fc20a",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "${\\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+      "title": "Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link",
       "category": "知識",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.06431",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.08051",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -53,7 +53,157 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "293bd91202c1627f34d4f6e3"
+      "fingerprint": "2d11cb7156bb58555c4f4fe0"
+    },
+    {
+      "id": "rss-565b0f0ad99746bb18f286",
+      "source_id": "bea-news",
+      "publisher_id": "bea",
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "category": "財經",
+      "published_at": "2026-12-08T13:30:00+00:00",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "source_role": "第一手統計機構",
+      "evidence_kind": "官方統計發布元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對官方表格、統計期間與數值？",
+        "是首次估計還是修正值？是否有後續更正？",
+        "有沒有可信的獨立解讀及不同假設？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "8ac8dc35b16a4b47feb85c80"
+    },
+    {
+      "id": "rss-2d697484bcb4b38ceb6d8c",
+      "source_id": "eia-energy",
+      "publisher_id": "eia",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "category": "能源",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source_role": "第一手能源統計機構",
+      "evidence_kind": "能源統計與分析機構公開標題元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對 EIA 正式統計來源、期間與單位？",
+        "是實際數據還是預測／情境？",
+        "有無其他機構或市場資料交叉驗證？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "d8a7431e4fbceec423e12658"
+    },
+    {
+      "id": "rss-daa01c76660019daf48e86",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "title": "Commissioner Roswall's speech at the event, 'Water for Prosperity'",
+      "category": "政治",
+      "published_at": "2026-12-08T14:40:27+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748",
+      "source_role": "第一手歐盟政策公告機構",
+      "evidence_kind": "歐盟政策官方發布標題元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對正式法規、公告內容與適用時間？",
+        "只是政策提案、政治表態，還是已生效措施？",
+        "是否有真正獨立的國際媒體或研究佐證？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "f7fa18c7c85271f2bb344348"
+    },
+    {
+      "id": "rss-035f724d84246441d440d6",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "category": "科技",
+      "published_at": "2026-12-09T19:20:00+00:00",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source_role": "研究機構自有新聞編輯室",
+      "evidence_kind": "MIT 自有研究報導標題元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對研究原始論文、方法、數據與限制？",
+        "是否有同儕審查、外部複現或第三方報導？",
+        "研究結果與商業部署或規模化是否有證據？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "0bf0ecc5578087cd3d9b3bae"
+    },
+    {
+      "id": "rss-b7d8e3ee9daa276f51fd7f",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "category": "科技",
+      "published_at": "2026-12-08T22:09:10+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+      "source_role": "第一手航太科研機構",
+      "evidence_kind": "航太與技術機構公開消息標題元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對 NASA 原始新聞及任務紀錄？",
+        "是研究、測試、實際部署或商業化？",
+        "相關成果有無獨立測試或第三方研究？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "0fe6d30af77f14873c17b4d5"
+    },
+    {
+      "id": "rss-f501fe64c4c71af6250f4f",
+      "source_id": "arxiv-ai",
+      "publisher_id": "arxiv",
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "category": "知識",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.08245",
+      "source_role": "研究預印本儲存平台",
+      "evidence_kind": "未確認同儕審查之預印本元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否閱讀摘要或論文、確認研究方法與樣本？",
+        "是否已通過同儕審查或有獨立重現結果？",
+        "有沒有實際部署、效能基準及限制證據？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "89966ec26b5eec21c4c08de4"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -81,13 +231,13 @@
       "fingerprint": "df2484cb996d622dd37f6a09"
     },
     {
-      "id": "rss-2d697484bcb4b38ceb6d8c",
+      "id": "rss-b5b0bde95d64d31287f333",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "title": "Natural gas generation set summer record as renewables gained market share",
       "category": "能源",
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -103,16 +253,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "38d98924487c39e76a294e85"
+      "fingerprint": "4a37c6cf010effce9e431309"
     },
     {
-      "id": "rss-be5f06eec381a98784dce5",
+      "id": "rss-c2b8205f13999243670766",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by Commissioner Lahbib on behalf of the EU and EU Member States at the Humanity in War Conference",
+      "title": "Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'",
       "category": "政治",
-      "published_at": "2026-12-07T15:58:28+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717",
+      "published_at": "2026-12-08T14:32:34+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -128,7 +278,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "5c3300fd77ec7274a5e9b49a"
+      "fingerprint": "44bdb6d9bf588904642e3df4"
     },
     {
       "id": "rss-b60bfc62990d053dcf2baa",
@@ -156,13 +306,13 @@
       "fingerprint": "3b71e1c42511042f58cda2f8"
     },
     {
-      "id": "rss-9c76933c89de94b3d3b7d8",
+      "id": "rss-ebfdb1970f1c5a01b3653f",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "title": "December 2026 Satellite Puzzler",
       "category": "科技",
-      "published_at": "2026-12-07T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+      "published_at": "2026-12-08T22:08:54+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,157 +328,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a4db703252ce73a924db0233"
-    },
-    {
-      "id": "rss-eecc466dfdd5758b78d32f",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "category": "知識",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source_role": "研究預印本儲存平台",
-      "evidence_kind": "未確認同儕審查之預印本元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否閱讀摘要或論文、確認研究方法與樣本？",
-        "是否已通過同儕審查或有獨立重現結果？",
-        "有沒有實際部署、效能基準及限制證據？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8b05fcdc64d8ee07b3cafa77"
-    },
-    {
-      "id": "rss-6830aad901d1c5d7f55124",
-      "source_id": "bea-news",
-      "publisher_id": "bea",
-      "title": "Personal Income and Outlays, October 2026",
-      "category": "財經",
-      "published_at": "2026-11-25T13:30:00+00:00",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "source_role": "第一手統計機構",
-      "evidence_kind": "官方統計發布元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對官方表格、統計期間與數值？",
-        "是首次估計還是修正值？是否有後續更正？",
-        "有沒有可信的獨立解讀及不同假設？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "5ea395781b12da6a3db0d15c"
-    },
-    {
-      "id": "rss-b5b0bde95d64d31287f333",
-      "source_id": "eia-energy",
-      "publisher_id": "eia",
-      "title": "Natural gas generation set summer record as renewables gained market share",
-      "category": "能源",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-      "source_role": "第一手能源統計機構",
-      "evidence_kind": "能源統計與分析機構公開標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對 EIA 正式統計來源、期間與單位？",
-        "是實際數據還是預測／情境？",
-        "有無其他機構或市場資料交叉驗證？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "4a37c6cf010effce9e431309"
-    },
-    {
-      "id": "rss-84485873cdd841b510a70c",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "title": "Commission welcomes political agreement to strengthen the control of drug precursors in the EU",
-      "category": "政治",
-      "published_at": "2026-12-07T14:48:50+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716",
-      "source_role": "第一手歐盟政策公告機構",
-      "evidence_kind": "歐盟政策官方發布標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對正式法規、公告內容與適用時間？",
-        "只是政策提案、政治表態，還是已生效措施？",
-        "是否有真正獨立的國際媒體或研究佐證？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7a44a5f39224568248e4bacd"
-    },
-    {
-      "id": "rss-b9a2bc0e5e87ae14db54ff",
-      "source_id": "mit-research",
-      "publisher_id": "mit_news",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "category": "科技",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "source_role": "研究機構自有新聞編輯室",
-      "evidence_kind": "MIT 自有研究報導標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對研究原始論文、方法、數據與限制？",
-        "是否有同儕審查、外部複現或第三方報導？",
-        "研究結果與商業部署或規模化是否有證據？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "9fd339d6800b2c7a65a625e4"
-    },
-    {
-      "id": "rss-e72d6ab27c3d41b7bbbb11",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "title": "A Greener Anatahan",
-      "category": "科技",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
-      "source_role": "第一手航太科研機構",
-      "evidence_kind": "航太與技術機構公開消息標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對 NASA 原始新聞及任務紀錄？",
-        "是研究、測試、實際部署或商業化？",
-        "相關成果有無獨立測試或第三方研究？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "748078113a4850956403b269"
+      "fingerprint": "ee717aeac4672d7d16f0d66b"
     }
   ]
 }
