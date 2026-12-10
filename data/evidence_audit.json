@@ -1,18 +1,19 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-09T11:47:33+00:00",
+    "generated_at": "2026-12-10T03:25:46+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
     "input_candidate_count": 12,
     "excluded_count": 0,
-    "publisher_count": 6,
+    "publisher_count": 7,
     "publishers": [
       "arxiv",
       "bea",
       "eia",
       "eu_commission",
+      "fed",
       "mit_news",
       "nasa"
     ],
@@ -81,13 +82,13 @@
       "fingerprint": "8ac8dc35b16a4b47feb85c80"
     },
     {
-      "id": "rss-2d697484bcb4b38ceb6d8c",
+      "id": "rss-4e396b5c52b9369d3df053",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "category": "能源",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -103,16 +104,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d8a7431e4fbceec423e12658"
+      "fingerprint": "a407f4ce0a7d5c1631cfea7a"
     },
     {
-      "id": "rss-4570f9e15cf51de8cdb464",
+      "id": "rss-924a7ff8d90751dca1eb2f",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Commissioner Roswall's speech at the event ‘100 Parties Initiative - Celebrating New Parties to the UN 1992 Water Convention'",
+      "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
       "category": "政治",
-      "published_at": "2026-12-09T10:15:00+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781",
+      "published_at": "2026-12-09T17:03:51+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -128,7 +129,32 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c169ebf10a4236e2a5b528e1"
+      "fingerprint": "69141b712333450a45a9dabe"
+    },
+    {
+      "id": "rss-8855bc9babf29b29ce20c7",
+      "source_id": "fed-monetary",
+      "publisher_id": "fed",
+      "title": "Federal Reserve issues FOMC statement",
+      "category": "財經",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_role": "第一手政策機構",
+      "evidence_kind": "官方發布元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對原始聲明／會議紀錄全文？",
+        "是否區分決策日期、發布時間與市場預期？",
+        "是否有獨立報導確認關鍵細節？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "9d4e7c21c79db730bac46153"
     },
     {
       "id": "rss-035f724d84246441d440d6",
@@ -156,13 +182,13 @@
       "fingerprint": "0bf0ecc5578087cd3d9b3bae"
     },
     {
-      "id": "rss-5965e403f868c8555a6ccc",
+      "id": "rss-94719f9e9b06464e2b317e",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
       "category": "科技",
-      "published_at": "2026-12-09T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+      "published_at": "2026-12-09T23:16:19+00:00",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8a261e50928702f7780d0764"
+      "fingerprint": "dfaeae66363ec820c40d6a55"
     },
     {
       "id": "rss-f4c61b35332b632469f5c8",
@@ -231,13 +257,13 @@
       "fingerprint": "df2484cb996d622dd37f6a09"
     },
     {
-      "id": "rss-b5b0bde95d64d31287f333",
+      "id": "rss-0249256a52f8ec5435096c",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Natural gas generation set summer record as renewables gained market share",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "category": "能源",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -253,16 +279,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "4a37c6cf010effce9e431309"
+      "fingerprint": "0a3a8c5468954e4b5f61edc4"
     },
     {
-      "id": "rss-6877561b835c5a9a212644",
+      "id": "rss-c57ccff08bf28b0ec372d9",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Commissioner Roswall's statement in the Panel on ID-F ‘Investments for Water' at the UN Water Conference 2026",
+      "title": "Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'",
       "category": "政治",
-      "published_at": "2026-12-09T10:10:35+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780",
+      "published_at": "2026-12-09T16:54:33+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -278,18 +304,18 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f48a2aaf2f2812a57b1fd1ad"
+      "fingerprint": "7f33f079e6017462876ecabc"
     },
     {
-      "id": "rss-3216db47d4e571fe01c20e",
-      "source_id": "mit-research",
-      "publisher_id": "mit_news",
-      "title": "A better way to identify unknown molecules",
-      "category": "科技",
-      "published_at": "2026-12-09T10:00:00+00:00",
-      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-      "source_role": "研究機構自有新聞編輯室",
-      "evidence_kind": "MIT 自有研究報導標題元資料",
+      "id": "rss-0d243129797917448a4614",
+      "source_id": "fed-monetary",
+      "publisher_id": "fed",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "category": "財經",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source_role": "第一手政策機構",
+      "evidence_kind": "官方發布元資料",
       "evidence_level": "M0",
       "verification_status": "未查證",
       "reading_scope": "僅公開標題、日期、來源連結",
@@ -298,37 +324,12 @@
       "independent_confirmation_count": 0,
       "importance_assessed": false,
       "questions": [
-        "是否核對研究原始論文、方法、數據與限制？",
-        "是否有同儕審查、外部複現或第三方報導？",
-        "研究結果與商業部署或規模化是否有證據？"
+        "是否核對原始聲明／會議紀錄全文？",
+        "是否區分決策日期、發布時間與市場預期？",
+        "是否有獨立報導確認關鍵細節？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c54660afd44bfce353089bb8"
-    },
-    {
-      "id": "rss-3a97acb050286afa357926",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "title": "Hunting for Hidden Fires in the Amazon",
-      "category": "科技",
-      "published_at": "2026-12-09T05:01:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon",
-      "source_role": "第一手航太科研機構",
-      "evidence_kind": "航太與技術機構公開消息標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對 NASA 原始新聞及任務紀錄？",
-        "是研究、測試、實際部署或商業化？",
-        "相關成果有無獨立測試或第三方研究？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "59ce4bf7ad4f4e35c44ce12c"
+      "fingerprint": "c6e3ecdb119e7eab259a9c09"
     }
   ]
 }

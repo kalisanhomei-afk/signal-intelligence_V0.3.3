@@ -1,25 +1,26 @@
 {
   "meta": {
     "version": "0.4.3",
-    "generated_at": "2026-12-09T11:47:37+00:00",
+    "generated_at": "2026-12-10T03:25:50+00:00",
     "status": "input_coverage_diagnostic_only",
     "rights_scope": "descriptive_public_metadata_only",
     "observed_items": 420,
     "approved_channels": 8,
-    "observed_channels": 7,
-    "observed_publishers": 6,
+    "observed_channels": 8,
+    "observed_publishers": 7,
     "publisher_ids": [
       "arxiv",
       "bea",
       "eia",
       "eu_commission",
+      "fed",
       "mit_news",
       "nasa"
     ],
-    "last_collection_success_at": "2026-12-09T11:47:28+00:00",
+    "last_collection_success_at": "2026-12-10T03:25:40+00:00",
     "collection_last_success_age_hours": 0.0,
     "domains_no_observed_publisher": 5,
-    "domains_single_publisher": 4,
+    "domains_single_publisher": 3,
     "benchmarked_event_count": 0,
     "benchmark_status": "not_measured_no_reference",
     "global_news_recall": null,
@@ -41,10 +42,11 @@
       "key": "us_macro",
       "label": "美國貨幣政策與經濟統計",
       "observed_publishers": [
-        "bea"
+        "bea",
+        "fed"
       ],
-      "observed_publisher_count": 1,
-      "source_status": "single_publisher_only",
+      "observed_publisher_count": 2,
+      "source_status": "multiple_publishers_not_same_claim",
       "claim_coverage_confirmed": false
     },
     {
@@ -132,39 +134,45 @@
   "publisher_activity": [
     {
       "publisher_id": "arxiv",
-      "item_count": 256,
+      "item_count": 242,
       "last_item_published_at": "2026-12-09T05:00:00+00:00",
-      "age_days_of_newest_item": 0.3
+      "age_days_of_newest_item": 0.9
     },
     {
       "publisher_id": "bea",
       "item_count": 2,
       "last_item_published_at": "2026-12-08T13:30:00+00:00",
-      "age_days_of_newest_item": 0.9
+      "age_days_of_newest_item": 1.6
     },
     {
       "publisher_id": "eia",
-      "item_count": 6,
-      "last_item_published_at": "2026-12-08T14:00:00+00:00",
-      "age_days_of_newest_item": 0.9
+      "item_count": 7,
+      "last_item_published_at": "2026-12-09T14:00:00+00:00",
+      "age_days_of_newest_item": 0.6
     },
     {
       "publisher_id": "eu_commission",
-      "item_count": 90,
-      "last_item_published_at": "2026-12-09T10:15:00+00:00",
-      "age_days_of_newest_item": 0.1
+      "item_count": 93,
+      "last_item_published_at": "2026-12-09T17:03:51+00:00",
+      "age_days_of_newest_item": 0.4
+    },
+    {
+      "publisher_id": "fed",
+      "item_count": 2,
+      "last_item_published_at": "2026-12-09T19:00:00+00:00",
+      "age_days_of_newest_item": 0.4
     },
     {
       "publisher_id": "mit_news",
-      "item_count": 15,
+      "item_count": 18,
       "last_item_published_at": "2026-12-09T19:20:00+00:00",
-      "age_days_of_newest_item": 0.0
+      "age_days_of_newest_item": 0.3
     },
     {
       "publisher_id": "nasa",
-      "item_count": 51,
-      "last_item_published_at": "2026-12-09T05:05:00+00:00",
-      "age_days_of_newest_item": 0.3
+      "item_count": 56,
+      "last_item_published_at": "2026-12-09T23:16:19+00:00",
+      "age_days_of_newest_item": 0.2
     }
   ],
   "benchmark_candidates": [],

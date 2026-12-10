@@ -2,19 +2,121 @@
   "meta": {
     "version": "0.3.4",
     "mode": "official_metadata",
-    "generated_at": "2026-12-09T11:47:28+00:00",
-    "last_attempt_at": "2026-12-09T11:47:28+00:00",
-    "last_success_at": "2026-12-09T11:47:28+00:00",
+    "generated_at": "2026-12-10T03:25:40+00:00",
+    "last_attempt_at": "2026-12-10T03:25:40+00:00",
+    "last_success_at": "2026-12-10T03:25:40+00:00",
     "successful_sources": 8,
     "source_count": 8,
     "status": "healthy",
-    "new_items_in_run": 40,
+    "new_items_in_run": 25,
     "item_count": 420,
     "retention_days": 45,
     "rights_scope": "descriptive_public_metadata_only",
     "note": "僅公開公告或研究的描述性元資料；不代表全文被查證、來源互為獨立證據，亦非 AI 精選。"
   },
   "items": [
+    {
+      "id": "rss-94719f9e9b06464e2b317e",
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T23:16:19+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-efbf8d3fd81b44ff0a0abd",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T21:58:09+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-e27c4b2eaa88e216cd08b9",
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T20:41:16+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-88ecb859e6b01fd448c73a",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:47:42+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-83e56548e56db47df0e1d5",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:46:11+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-8c83ff723380c8879aa6ce",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:26:45+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
     {
       "id": "rss-035f724d84246441d440d6",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
@@ -30,7 +132,313 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-8855bc9babf29b29ce20c7",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_id": "fed-monetary",
+      "publisher_id": "fed",
+      "source": "Federal Reserve｜貨幣政策",
+      "category": "財經",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-0d243129797917448a4614",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source_id": "fed-monetary",
+      "publisher_id": "fed",
+      "source": "Federal Reserve｜貨幣政策",
+      "category": "財經",
+      "source_kind": "official",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-0cb29a2842e762d44194a2",
+      "title": "A Colorful View from the International Space Station",
+      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T18:50:48+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-3d84d175a3eb643611fdbf",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T18:14:54+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-af927e11b306fc130c4fa6",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T17:33:54+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-c290bdc2f17e23313a33ef",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "category": "科技",
+      "source_kind": "official",
+      "published_at": "2026-12-09T17:30:08+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-924a7ff8d90751dca1eb2f",
+      "title": "Commissioner Roswall's speech at the event to mark the Second Progress Report of the Team Europe Initiative on Transboundary Water Management in Africa (TEI-TWM)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T17:03:51+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-e2012ecc47c4445fd08e73",
+      "title": "A new protocol “purifies” qubits to preserve their fragile states",
+      "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-c57ccff08bf28b0ec372d9",
+      "title": "Commissioner Roswall's speech at the event, ‘Meet the Leader Engagement with Young Water Envoys'",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T16:54:33+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-8bddd2f7644ef404a9d2cb",
+      "title": "Remarks by Commissioner Várhelyi on the poultry welfare proposal and the Commission's response to the European citizens' initiative 'Fur Free Europe'",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T16:36:32+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-4af3138970a9b15c0ec339",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-09T16:25:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-6a091ce167a2134abfe61e",
+      "title": "How a soil microbe defends itself in a toxin-filled environment",
+      "url": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-2de020c2685f4cabba35a7",
+      "title": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T15:32:42+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-4e396b5c52b9369d3df053",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "source_id": "eia-energy",
+      "publisher_id": "eia",
+      "source": "EIA｜Today in Energy",
+      "category": "能源",
+      "source_kind": "official",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-b300192e5bb724c5ce05a1",
+      "title": "Daily News 09 / 12 / 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T13:26:01+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-7b9d27a18388f7d6579910",
+      "title": "Speech by Commissioner Kubilius at ASD Brussels Conference 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T12:07:18+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-1cf0f8e295ec0c5a01b52d",
+      "title": "Remarks by Executive Vice-President Séjourné and Commissioner Šefčovič on the DiversifyEU package",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T11:00:37+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
+      "id": "rss-0d1d40855a68a5da808b3f",
+      "title": "Factsheet on DiversifyEU",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-09T10:55:13+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-4570f9e15cf51de8cdb464",
@@ -47,7 +455,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-6877561b835c5a9a212644",
@@ -64,7 +472,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-b01dc01bff13faa0aadf6b",
@@ -98,7 +506,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-5965e403f868c8555a6ccc",
@@ -149,7 +557,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-f4c61b35332b632469f5c8",
@@ -166,7 +574,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-f285566db980e141428aa2",
@@ -183,7 +591,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-d7761ded6b6bc68e7da918",
@@ -200,7 +608,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-d0463e6c86606f8868f2e4",
@@ -217,7 +625,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-bff7a8dbceee02ec3aab00",
@@ -234,7 +642,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-bf44ed649eacec2f517786",
@@ -251,7 +659,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-bc7967a03a77622ed636f6",
@@ -268,7 +676,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-ba422de02158c25c53dcec",
@@ -285,7 +693,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-ab7ed530c897d3b8cd611e",
@@ -302,7 +710,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-a922b439ce4577f75820ed",
@@ -319,7 +727,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9bcb92b0dbc3042586b15f",
@@ -336,7 +744,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-95814824ed1336374192c8",
@@ -353,7 +761,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-954a0509d9fa92d44ac310",
@@ -370,7 +778,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9400d80eceb99f944179f1",
@@ -387,7 +795,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-90a1c192284c79b7cbf54e",
@@ -404,7 +812,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-7966ae6d11daca5059a482",
@@ -421,7 +829,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-68a644cbc1d9990babe741",
@@ -438,7 +846,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-666323cba61f113a08d293",
@@ -455,7 +863,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-54a20a79616969e9a93335",
@@ -472,7 +880,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-4b02f9dba538e0e764d50f",
@@ -489,7 +897,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-4a150cbfd3d4f48af506ae",
@@ -506,7 +914,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-4769c945fa5de228f7e31e",
@@ -523,7 +931,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-431d97f476306d369ad1e6",
@@ -540,7 +948,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-3f258480631a6363594b73",
@@ -557,7 +965,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-3cd325284465c7a0a4bcd4",
@@ -574,7 +982,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-3aa01960301245b2c6deb2",
@@ -591,7 +999,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-380035e44924080d99f464",
@@ -608,7 +1016,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-34bbde911c95a43afa9de3",
@@ -625,7 +1033,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-178db130f12604c33fb7c0",
@@ -642,7 +1050,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-148f987760484399512195",
@@ -659,7 +1067,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-0f24df051b04a4303fe428",
@@ -676,7 +1084,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-04a203c5bf24b04a152765",
@@ -693,7 +1101,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-e4c0dffd1b89b9df29d866",
@@ -917,9 +1325,9 @@
       "last_seen_at": "2026-12-09T11:47:28+00:00"
     },
     {
-      "id": "rss-2d697484bcb4b38ceb6d8c",
+      "id": "rss-0249256a52f8ec5435096c",
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "source_id": "eia-energy",
       "publisher_id": "eia",
       "source": "EIA｜Today in Energy",
@@ -930,8 +1338,8 @@
       "status": "來源元資料，內容未查證",
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
-      "first_seen_at": "2026-12-08T02:24:40+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "first_seen_at": "2026-12-10T03:25:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9d0ff64a91eed71a40f670",
@@ -965,7 +1373,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-0efb961894457d8f1952e5",
@@ -1645,7 +2053,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-08T02:24:40+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-be5f06eec381a98784dce5",
@@ -1699,6 +2107,23 @@
       "last_seen_at": "2026-12-08T02:24:40+00:00"
     },
     {
+      "id": "rss-2d697484bcb4b38ceb6d8c",
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source_id": "eia-energy",
+      "publisher_id": "eia",
+      "source": "EIA｜Today in Energy",
+      "category": "能源",
+      "source_kind": "official",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-08T02:24:40+00:00",
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
+    },
+    {
       "id": "rss-447544e3f95d65abd745d2",
       "title": "Daily News 07 / 12 / 2026",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2711",
@@ -1747,7 +2172,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-08T02:24:40+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9c76933c89de94b3d3b7d8",
@@ -3311,7 +3736,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-12d55e7e931a1f396931bb",
@@ -3328,7 +3753,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9e6db592ef0fb226d8294c",
@@ -3464,7 +3889,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-04T02:48:22+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-d702800178331a8171f078",
@@ -4093,7 +4518,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T14:49:25+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-496594eab05e582d787191",
@@ -4297,7 +4722,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T03:00:33+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-5f8c2940084fbd70a587e3",
@@ -4399,7 +4824,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-03T03:00:33+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-9c2c71cbe292d46b56f583",
@@ -4416,7 +4841,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-92d357909e1596b1947360",
@@ -4433,7 +4858,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T14:46:35+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-180ef4673b41e369b01109",
@@ -5198,7 +5623,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-e749e139d9a21d1af4113b",
@@ -5215,7 +5640,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-02T02:48:26+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-a78d2b622948e4197d9900",
@@ -5351,7 +5776,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-7f566d8212b57d5318e301",
@@ -5623,7 +6048,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T14:36:50+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-c754b5cf36e687038ff7a9",
@@ -6235,7 +6660,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-01T02:29:12+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
+      "last_seen_at": "2026-12-10T03:25:40+00:00"
     },
     {
       "id": "rss-3eb230ab9525af94c10a4d",
@@ -6729,431 +7154,6 @@
       "summary": null,
       "first_seen_at": "2026-11-30T13:50:08+00:00",
       "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-84d1ef091ee37f773c86e7",
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-7aa7b9d643d15ca56435f7",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-76f2184c65c8e6844c4e29",
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-68169bf0f41c454c2188bb",
-      "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
-      "url": "https://arxiv.org/abs/2611.35073",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-67b06bfd7c83e1dd1883de",
-      "title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM",
-      "url": "https://arxiv.org/abs/2611.35174",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-544f4a0e8aa5402ec82da0",
-      "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
-      "url": "https://arxiv.org/abs/2611.35124",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-4f49733bb4829b467d5ee8",
-      "title": "A World Model for Assembly Sequence Planning",
-      "url": "https://arxiv.org/abs/2611.35251",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-4ae05cb62a3f73b9a4e7c5",
-      "title": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
-      "url": "https://arxiv.org/abs/2611.35065",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-391e6e9820c9455a85ee00",
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-245d8b0735642feb04aa77",
-      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
-      "url": "https://arxiv.org/abs/2611.35363",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-22656a436532c1fd6411f0",
-      "title": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
-      "url": "https://arxiv.org/abs/2611.35243",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-22595d4db73e5c28317102",
-      "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
-      "url": "https://arxiv.org/abs/2611.35334",
-      "source_id": "arxiv-robotics",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜機器人研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-0dc3584db4f1b3a2b61af0",
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-0d90d8328199172efcd101",
-      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "source_id": "arxiv-ai",
-      "publisher_id": "arxiv",
-      "source": "arXiv｜人工智慧研究",
-      "category": "知識",
-      "source_kind": "research",
-      "published_at": "2026-11-30T05:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-12-01T02:29:12+00:00"
-    },
-    {
-      "id": "rss-2873f420528edca313bc16",
-      "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-11-30T13:50:08+00:00"
-    },
-    {
-      "id": "rss-05634cb032cc01d464ae67",
-      "title": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-29T23:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T13:50:08+00:00",
-      "last_seen_at": "2026-11-30T13:50:08+00:00"
-    },
-    {
-      "id": "rss-c9102bce3d8c2e6d34a2cb",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-29T20:17:39+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-30T01:52:29+00:00",
-      "last_seen_at": "2026-12-02T02:48:26+00:00"
-    },
-    {
-      "id": "rss-a377fa52c9ffff6fe597ce",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-29T05:05:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-29T13:31:16+00:00",
-      "last_seen_at": "2026-12-02T02:48:26+00:00"
-    },
-    {
-      "id": "rss-073b49d2435cb7556ac0d6",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-28T05:05:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-28T13:29:52+00:00",
-      "last_seen_at": "2026-12-01T14:36:50+00:00"
-    },
-    {
-      "id": "rss-894a6b250af49ef31f0886",
-      "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-27T23:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-28T13:29:52+00:00",
-      "last_seen_at": "2026-11-30T13:50:08+00:00"
-    },
-    {
-      "id": "rss-1380af4ce3b5ec939865d5",
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-27T15:01:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-28T01:46:56+00:00",
-      "last_seen_at": "2026-12-01T14:36:50+00:00"
-    },
-    {
-      "id": "rss-606ac8fb55254a3b156a68",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "category": "科技",
-      "source_kind": "official",
-      "published_at": "2026-11-27T14:22:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-28T01:46:56+00:00",
-      "last_seen_at": "2026-12-01T14:36:50+00:00"
-    },
-    {
-      "id": "rss-741fb6ced11a18eb26726e",
-      "title": "Global electricity generation more than doubled from 2000 to 2025",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "source_id": "eia-energy",
-      "publisher_id": "eia",
-      "source": "EIA｜Today in Energy",
-      "category": "能源",
-      "source_kind": "official",
-      "published_at": "2026-11-27T14:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-28T01:46:56+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-1a373660326a8393d400c5",
-      "title": "Keynote speech by Commissioner Albuquerque at the Training Day' of the 10th Anniversary of the ECB Simulation Conference for University Students",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2613",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-27T12:48:42+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-27T13:45:00+00:00",
-      "last_seen_at": "2026-11-30T01:52:29+00:00"
-    },
-    {
-      "id": "rss-16531d09a8a353015f292a",
-      "title": "Daily News 27 / 11 / 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2609",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-11-27T10:27:23+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-11-27T13:45:00+00:00",
-      "last_seen_at": "2026-11-30T01:52:29+00:00"
     }
   ],
   "sources": [
@@ -7166,9 +7166,9 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 110,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 78,
       "evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
     },
     {
@@ -7180,9 +7180,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 52,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 240,
       "evidence_url": "https://www.bea.gov/help/faq/147"
     },
     {
@@ -7194,9 +7194,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 281,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 287,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7208,9 +7208,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 55,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 81,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7220,11 +7220,11 @@
       "source_kind": "official",
       "category": "能源",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 78,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 197,
       "evidence_url": "https://www.eia.gov/TODAYINENERGY/about.php"
     },
     {
@@ -7236,9 +7236,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 78,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 131,
       "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
@@ -7250,9 +7250,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 378,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 477,
       "evidence_url": "https://commission.europa.eu/legal-notice_en"
     },
     {
@@ -7264,9 +7264,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-09T11:47:28+00:00",
-      "last_success_at": "2026-12-09T11:47:28+00:00",
-      "latency_ms": 82,
+      "last_attempt_at": "2026-12-10T03:25:40+00:00",
+      "last_success_at": "2026-12-10T03:25:40+00:00",
+      "latency_ms": 144,
       "evidence_url": "https://news.mit.edu/terms-of-use"
     }
   ]
