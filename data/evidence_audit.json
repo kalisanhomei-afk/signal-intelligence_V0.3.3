@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-11T06:00:31+00:00",
+    "generated_at": "2026-12-12T05:59:45+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-ece1227e09920eff58e17b",
-      "source_id": "arxiv-robotics",
+      "id": "rss-e51dd392bf7157422553d1",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
       "category": "知識",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.15836",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.15677",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c2eb32b38375713b72a7b548"
+      "fingerprint": "d6fc5cfcc252b4444363acdd"
     },
     {
       "id": "rss-4090e641722bfae2f5288e",
@@ -107,13 +107,13 @@
       "fingerprint": "a407f4ce0a7d5c1631cfea7a"
     },
     {
-      "id": "rss-9425b2b0ce2a3e56a263fe",
+      "id": "rss-aba5bd3188886c6a5798b8",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Speech by Commissioner Lahbib at the Baltic Individual Crisis Preparedness Barometer",
+      "title": "Commission will add two ship recycling facilities in India to the European List",
       "category": "政治",
-      "published_at": "2026-12-10T16:49:31+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804",
+      "published_at": "2026-12-11T15:44:56+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8993cba6d54791ae0d288977"
+      "fingerprint": "43f6a63c691b89aa5c2994f1"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -157,13 +157,13 @@
       "fingerprint": "9d4e7c21c79db730bac46153"
     },
     {
-      "id": "rss-3a5104205fdeb8c5a45c68",
+      "id": "rss-26f8c6c2e68f7f3729e3ee",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+      "title": "From Earth, a new view of the universe",
       "category": "科技",
-      "published_at": "2026-12-10T21:55:00+00:00",
-      "url": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+      "published_at": "2026-12-11T18:55:00+00:00",
+      "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -179,16 +179,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "4a590c201a5a7fe037af8858"
+      "fingerprint": "70491ed42926355ebc6259e0"
     },
     {
-      "id": "rss-e3787d9835df589698123d",
+      "id": "rss-046c845a02585ec86a3480",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "category": "科技",
-      "published_at": "2026-12-11T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace",
+      "published_at": "2026-12-12T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3ed55da396b676d8ca799759"
+      "fingerprint": "95979c8d8351208bbd4d5742"
     },
     {
-      "id": "rss-ec0b6eeb19a39ee9f6c9f9",
-      "source_id": "arxiv-robotics",
+      "id": "rss-de8efe58d9471f50bab189",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
+      "title": "Personal Agent Market with Verification",
       "category": "知識",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.16065",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.15861",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c053ce063dc20d64240d914d"
+      "fingerprint": "704f14f644d95050568cad85"
     },
     {
       "id": "rss-565b0f0ad99746bb18f286",
@@ -282,13 +282,13 @@
       "fingerprint": "0a3a8c5468954e4b5f61edc4"
     },
     {
-      "id": "rss-62445b883f7a108d87d10c",
+      "id": "rss-331296f1d69774366ccdef",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Daily News 10 / 12 / 2026",
+      "title": "Daily News 11 / 12 / 2026",
       "category": "政治",
-      "published_at": "2026-12-10T10:37:24+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
+      "published_at": "2026-12-11T10:38:53+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "80d62c153ffb4c55d5c22628"
+      "fingerprint": "1f0d7110c05bf7669f5a3734"
     },
     {
       "id": "rss-0d243129797917448a4614",
