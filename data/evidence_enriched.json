@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.2",
-    "generated_at": "2026-12-13T04:45:27+00:00",
+    "generated_at": "2026-12-14T03:54:07+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "primary_metadata_enrichment_only",
     "candidate_count": 12,
@@ -117,13 +117,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-aba5bd3188886c6a5798b8",
+      "id": "rss-21b8d16e71712adda8499f",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Commission will add two ship recycling facilities in India to the European List",
+      "title": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026",
       "category": "政治",
-      "published_at": "2026-12-11T15:44:56+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+      "published_at": "2026-12-13T23:09:55+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -139,7 +139,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "43f6a63c691b89aa5c2994f1",
+      "fingerprint": "2060e373d0d08d6d2d22d881",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
@@ -204,13 +204,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-046c845a02585ec86a3480",
+      "id": "rss-8822a347b120b1eb71f588",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "category": "科技",
-      "published_at": "2026-12-12T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+      "published_at": "2026-12-13T16:59:26+00:00",
+      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -226,7 +226,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "95979c8d8351208bbd4d5742",
+      "fingerprint": "b69b28cf3de238a0e95fee9b",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
@@ -323,13 +323,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-331296f1d69774366ccdef",
+      "id": "rss-aba5bd3188886c6a5798b8",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Daily News 11 / 12 / 2026",
+      "title": "Commission will add two ship recycling facilities in India to the European List",
       "category": "政治",
-      "published_at": "2026-12-11T10:38:53+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814",
+      "published_at": "2026-12-11T15:44:56+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -345,7 +345,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "1f0d7110c05bf7669f5a3734",
+      "fingerprint": "43f6a63c691b89aa5c2994f1",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
