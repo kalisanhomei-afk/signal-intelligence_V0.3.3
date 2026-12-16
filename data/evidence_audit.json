@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-16T06:01:51+00:00",
+    "generated_at": "2026-12-16T21:17:36+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -107,13 +107,13 @@
       "fingerprint": "a407f4ce0a7d5c1631cfea7a"
     },
     {
-      "id": "rss-65c2fff0867111aaf74d5e",
+      "id": "rss-d0b47572220b844a2ed0cc",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
+      "title": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
       "category": "政治",
-      "published_at": "2026-12-15T15:54:28+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
+      "published_at": "2026-12-16T13:51:12+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3fa5b24d1b705737cfaa4c9b"
+      "fingerprint": "ac8c28e63b9407a8ffd2c084"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -182,13 +182,13 @@
       "fingerprint": "70491ed42926355ebc6259e0"
     },
     {
-      "id": "rss-645cde70c9d96cd2fde3be",
+      "id": "rss-67592bb0a2647cb34dc15b",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
       "category": "科技",
-      "published_at": "2026-12-16T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+      "published_at": "2026-12-16T18:53:01+00:00",
+      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "1c87f91712c18b9b3aaedfb3"
+      "fingerprint": "0552c3b5f490df9335a86ccd"
     },
     {
       "id": "rss-ec0956624b0d473f596ded",
@@ -282,13 +282,13 @@
       "fingerprint": "0a3a8c5468954e4b5f61edc4"
     },
     {
-      "id": "rss-5223d89ef5965ee32d4486",
+      "id": "rss-5c8fce16dd28f2b8b2a536",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
+      "title": "Joint press release following the EU-India Leaders' Meeting",
       "category": "政治",
-      "published_at": "2026-12-15T15:27:59+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
+      "published_at": "2026-12-16T13:24:51+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "11e5934e2bc5dd7c0b0d8e97"
+      "fingerprint": "99682e190d43eaea6e9e44ad"
     },
     {
       "id": "rss-0d243129797917448a4614",
