@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.2",
-    "generated_at": "2026-12-15T10:12:46+00:00",
+    "generated_at": "2026-12-16T06:01:55+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "primary_metadata_enrichment_only",
     "candidate_count": 12,
@@ -27,13 +27,13 @@
   },
   "items": [
     {
-      "id": "rss-f85985e07ffe87570ba68d",
-      "source_id": "arxiv-robotics",
+      "id": "rss-fe9024c378b1a8b0d2ede4",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
       "category": "知識",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.19475",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.23041",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -49,14 +49,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c7eebe88cb9b0549f60af67a",
-      "author_abstract": "Video world models predict the consequences of robot actions, but their predictions are difficult to inspect and correct through pixels alone. We present a world model that exposes its predicted future as metric 3D point trajectories over time, i.e. 4D points, providing an editable geometric plan. The model jointly generates video and point trajectories using a pretrained video diffusion transformer and decodes robot actions solely from the point latent. A vision-language agent inspects the generated trajectories alongside current observations, identifies anticipated task failures, and edits the relevant points. The world model then regenerates video and point trajectories from the edited plan and decodes actions from the regenerated point latent. This connects geometric corrections to both future prediction and action generation. In simulation, agent steering increases average success from 20.8% to 47.5% on four FurnitureBench assembly tasks and from 7.7% to 27.4% on RoboCasa365 composite tasks. These results show that an explicit metric plan lets agent reasoning correct anticipated failures before execution, with the largest gains on long tasks whose later steps depend on earlier ones.",
+      "fingerprint": "dfd7e49a694baf78e4a6a234",
+      "author_abstract": "Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs) typically approach these problems through autoregressive (AR) generation, producing an answer token by token before mapping it back to a decision. The emerging System One paradigm like Typesafe's Jev offers a different approach: when the possible outcomes are known, models can make the decision directly. However, these design choices have not been systematically disentangled for multimodal medical decision making under shared backbones, tasks, and evaluation conditions. We present Medical SysOne, a controlled empirical study of this design space across seven medical QA and VQA benchmarks. Rather than treating generation and direct decision models as two endpoints, we progressively examine what is gained by removing autoregressive decoding, learning specifically for decision making, adapting the underlying model, and ultimately moving from autoregressive to non-autoregressive (NAR) decision models. We further investigate how model confidence can support selective answering and abstention at inference time. Our study reveals that moving from generation to direct medical decisions is not a single-step improvement: choices that benefit efficiency do not necessarily produce the best predictions, and choices that improve accuracy do not always yield more reliable confidence. The resulting trade-offs also change across text and vision tasks and between AR and NAR models. These findings challenge the assumption that there is a single best route to System One medical reasoning and instead expose a set of design choices governing when generation can be removed, when decision-specific learning helps, and when a model should answer at all.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.19475",
+      "metadata_record_url": "https://arxiv.org/abs/2612.23041",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-15T10:12:46+00:00"
+      "metadata_retrieved_at": "2026-12-16T06:01:55+00:00"
     },
     {
       "id": "rss-4090e641722bfae2f5288e",
@@ -117,13 +117,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-4801857fdbbf766cbda2a6",
+      "id": "rss-65c2fff0867111aaf74d5e",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Speech by Commissioner Hoekstra in the European Parliament Plenary debate on the Automotive Package",
+      "title": "Opening Statement by Commissioner Kubilius at the ESA Intermediate Ministerial Meeting",
       "category": "政治",
-      "published_at": "2026-12-15T09:37:53+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834",
+      "published_at": "2026-12-15T15:54:28+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2841",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -139,7 +139,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f0d5cb82cb672af46c7fc16f",
+      "fingerprint": "3fa5b24d1b705737cfaa4c9b",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
@@ -204,13 +204,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-19870b5b99e5f9b2e18a21",
+      "id": "rss-645cde70c9d96cd2fde3be",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
       "category": "科技",
-      "published_at": "2026-12-15T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+      "published_at": "2026-12-16T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -226,20 +226,20 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "34af71085eee8e7f1f7b676d",
+      "fingerprint": "1c87f91712c18b9b3aaedfb3",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
       "original_document_verified": false
     },
     {
-      "id": "rss-f207636e011048d53b2320",
+      "id": "rss-ec0956624b0d473f596ded",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
       "category": "知識",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.19057",
+      "published_at": "2026-12-16T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.23123",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -255,14 +255,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2c18e7710ff5e26a96a3a59d",
-      "author_abstract": "An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must remain intact. We turn an audit or production finding into a scoped correction, regression-test the resulting checkpoint, and return it with the evidence needed to accept, revise, or reject it. We apply the workflow to two selectivity problems, multilingual safety and cybersecurity assistance. Both repairs improve their target and carry a cost elsewhere: the multilingual repair raises benign over-refusal and stereotype-confirming answers, and the cybersecurity repair refuses more legitimate security requests. A candidate is useful only when its effects on legitimate utility, capability, fairness, and linguistic behavior remain acceptable for the deployment in question.",
+      "fingerprint": "b00ae094d873c8cac1730db1",
+      "author_abstract": "Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, but the transfer typically requires more than 10k unique rows of data. We ask whether this data cost is paid separately for each trait or is shared across traits and can be paid in advance. We study this with \\emph{subliminal priming}: a model is first finetuned on pooled number data from 50 teachers, each prompted to prefer a different item, none of which is the target trait, and then on data from a teacher that prefers the target. On Llama-3.1-8B and Qwen2.5-7B, priming with animal-preferring teachers lowers the number of unique rows needed for transfer by $\\gtrsim 10$ times. Priming with teachers that prefer generic nouns from unrelated categories lowers it by $\\gtrsim 3$ times, while priming with unbiased teachers raises it. A single primed model lowers the thresholds for several target traits, so most of the data cost is shared, and a generic preference in the teachers is sufficient. In activation space, the shift vectors of all biased teachers align with a shared preference direction; priming slowly builds a component along it, which the installing stage then grows quickly. How susceptible a model is to subliminal transfer therefore depends on its finetuning history, not only on subliminal data associated with the trait.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.19057",
+      "metadata_record_url": "https://arxiv.org/abs/2612.23123",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-15T10:12:46+00:00"
+      "metadata_retrieved_at": "2026-12-16T06:01:55+00:00"
     },
     {
       "id": "rss-565b0f0ad99746bb18f286",
@@ -323,13 +323,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-f6e0d834b4b5b389c47206",
+      "id": "rss-5223d89ef5965ee32d4486",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Joint press statement by President von der Leyen and Prime Minister Takaichi in the margins of the G20",
+      "title": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
       "category": "政治",
-      "published_at": "2026-12-14T19:24:26+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832",
+      "published_at": "2026-12-15T15:27:59+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -345,7 +345,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "e8ce6a522a500ec02222cf49",
+      "fingerprint": "11e5934e2bc5dd7c0b0d8e97",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
