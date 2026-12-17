@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-17T06:17:14+00:00",
+    "generated_at": "2026-12-17T17:59:05+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -82,13 +82,13 @@
       "fingerprint": "2e85081345b3f4a9a0a92491"
     },
     {
-      "id": "rss-4e396b5c52b9369d3df053",
+      "id": "rss-abe57cef2fc379aa72f86d",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "title": "Global seaborne diesel exports recovered in October",
       "category": "能源",
-      "published_at": "2026-12-09T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -104,16 +104,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a407f4ce0a7d5c1631cfea7a"
+      "fingerprint": "4e42f5231e8bb75db71e3feb"
     },
     {
-      "id": "rss-10275e25b81e7628b628ef",
+      "id": "rss-f27ef0e3089f0e5a9e0871",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by President von der Leyen with President Costa and Taoiseach Martin following the European Council meeting of December 2026",
+      "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
       "category": "政治",
-      "published_at": "2026-12-16T17:38:26+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
+      "published_at": "2026-12-17T16:50:01+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "ffd12b2922691c85371e636d"
+      "fingerprint": "d340cbe0d3355241fc77a93c"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -182,13 +182,13 @@
       "fingerprint": "27748bfaa118f9acde24788c"
     },
     {
-      "id": "rss-69c0e74063944e65ecfc3b",
+      "id": "rss-016c5f4ea8c32b98fcf9cb",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "title": "Northern Coalsack Nebula",
       "category": "科技",
-      "published_at": "2026-12-17T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
+      "published_at": "2026-12-17T17:13:58+00:00",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "57d6cd4bd4088d8debbb15f4"
+      "fingerprint": "070f13dd3680c1bf163ba539"
     },
     {
       "id": "rss-e3bea9e2d192e3eb63b503",
@@ -257,13 +257,13 @@
       "fingerprint": "8ac8dc35b16a4b47feb85c80"
     },
     {
-      "id": "rss-0249256a52f8ec5435096c",
+      "id": "rss-4e396b5c52b9369d3df053",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "category": "能源",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -279,16 +279,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "0a3a8c5468954e4b5f61edc4"
+      "fingerprint": "a407f4ce0a7d5c1631cfea7a"
     },
     {
-      "id": "rss-db6fe96a1ac53da7e37bf6",
+      "id": "rss-93c39d13077ef614bbccb5",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "EU priorities for 2027: competitiveness, resilience and affordability",
+      "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
       "category": "政治",
-      "published_at": "2026-12-16T16:02:59+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
+      "published_at": "2026-12-17T14:35:50+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "6c3d14a670cd415b982ed392"
+      "fingerprint": "c856237c116ef0853f589b33"
     },
     {
       "id": "rss-0d243129797917448a4614",
