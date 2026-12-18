@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-18T05:42:22+00:00",
+    "generated_at": "2026-12-18T17:47:15+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-f8488103f0e828abc60059",
+      "id": "rss-ff11b03203b43ec7e3b2c7",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
+      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
       "category": "知識",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.25705",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.27334",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,16 +54,16 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2dda316aa82675d76a9d89c2"
+      "fingerprint": "a72675736418eeace8caa3b9"
     },
     {
-      "id": "rss-4090e641722bfae2f5288e",
+      "id": "rss-0041b60e8b8728bbf21b45",
       "source_id": "bea-news",
       "publisher_id": "bea",
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
       "category": "財經",
-      "published_at": "2026-12-10T13:30:00+00:00",
-      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "published_at": "2026-12-18T13:30:00+00:00",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
       "source_role": "第一手統計機構",
       "evidence_kind": "官方統計發布元資料",
       "evidence_level": "M0",
@@ -79,16 +79,16 @@
         "有沒有可信的獨立解讀及不同假設？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2e85081345b3f4a9a0a92491"
+      "fingerprint": "1ca25400d55559a640d66642"
     },
     {
-      "id": "rss-abe57cef2fc379aa72f86d",
+      "id": "rss-4de82571376093e0714ad1",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Global seaborne diesel exports recovered in October",
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
       "category": "能源",
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -104,16 +104,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "4e42f5231e8bb75db71e3feb"
+      "fingerprint": "ebfcd22254c371835bec5e0a"
     },
     {
-      "id": "rss-f27ef0e3089f0e5a9e0871",
+      "id": "rss-8af52f8cf0eaf5ebab8576",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
+      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
       "category": "政治",
-      "published_at": "2026-12-17T16:50:01+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
+      "published_at": "2026-12-18T14:01:51+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d340cbe0d3355241fc77a93c"
+      "fingerprint": "3e1c57452308f983e6716cec"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -182,13 +182,13 @@
       "fingerprint": "b36cba75f93b5b825873bc93"
     },
     {
-      "id": "rss-e8baed06479ab7d1ee42bc",
+      "id": "rss-82c45dcd57ae4aca7f07cf",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "title": "Space Station Festivities",
       "category": "科技",
-      "published_at": "2026-12-18T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+      "published_at": "2026-12-18T17:10:13+00:00",
+      "url": "https://www.nasa.gov/image-article/space-station-festivities",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "5535c082c9b3e2067a96ee7d"
+      "fingerprint": "c40e9e580e857b1797fe1438"
     },
     {
-      "id": "rss-e3bea9e2d192e3eb63b503",
-      "source_id": "arxiv-ai",
+      "id": "rss-f6de8ed04cee1a3953d6b6",
+      "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
       "category": "知識",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.25399",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.27239",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,16 +229,16 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "4e3d5ba7288e18569ee1c897"
+      "fingerprint": "b536b79f9a43917f976c8594"
     },
     {
-      "id": "rss-565b0f0ad99746bb18f286",
+      "id": "rss-4090e641722bfae2f5288e",
       "source_id": "bea-news",
       "publisher_id": "bea",
-      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
       "category": "財經",
-      "published_at": "2026-12-08T13:30:00+00:00",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "published_at": "2026-12-10T13:30:00+00:00",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
       "source_role": "第一手統計機構",
       "evidence_kind": "官方統計發布元資料",
       "evidence_level": "M0",
@@ -254,16 +254,16 @@
         "有沒有可信的獨立解讀及不同假設？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8ac8dc35b16a4b47feb85c80"
+      "fingerprint": "2e85081345b3f4a9a0a92491"
     },
     {
-      "id": "rss-4e396b5c52b9369d3df053",
+      "id": "rss-abe57cef2fc379aa72f86d",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "title": "Global seaborne diesel exports recovered in October",
       "category": "能源",
-      "published_at": "2026-12-09T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -279,16 +279,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a407f4ce0a7d5c1631cfea7a"
+      "fingerprint": "4e42f5231e8bb75db71e3feb"
     },
     {
-      "id": "rss-93c39d13077ef614bbccb5",
+      "id": "rss-41caaab44ea68457d9b519",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
       "category": "政治",
-      "published_at": "2026-12-17T14:35:50+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+      "published_at": "2026-12-18T09:59:05+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c856237c116ef0853f589b33"
+      "fingerprint": "c1dbecd0e10d8616e0c8f6d2"
     },
     {
       "id": "rss-0d243129797917448a4614",
