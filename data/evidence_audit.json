@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-17T17:59:05+00:00",
+    "generated_at": "2026-12-18T05:42:22+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -157,13 +157,13 @@
       "fingerprint": "9d4e7c21c79db730bac46153"
     },
     {
-      "id": "rss-7a76077e391f5d92cd584e",
+      "id": "rss-b4976b7971d85a6b7eae4f",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "From waste to walls: Growing buildings out of seaweed",
+      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
       "category": "科技",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+      "published_at": "2026-12-17T21:55:00+00:00",
+      "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -179,16 +179,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "27748bfaa118f9acde24788c"
+      "fingerprint": "b36cba75f93b5b825873bc93"
     },
     {
-      "id": "rss-016c5f4ea8c32b98fcf9cb",
+      "id": "rss-e8baed06479ab7d1ee42bc",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Northern Coalsack Nebula",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
       "category": "科技",
-      "published_at": "2026-12-17T17:13:58+00:00",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+      "published_at": "2026-12-18T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "070f13dd3680c1bf163ba539"
+      "fingerprint": "5535c082c9b3e2067a96ee7d"
     },
     {
       "id": "rss-e3bea9e2d192e3eb63b503",

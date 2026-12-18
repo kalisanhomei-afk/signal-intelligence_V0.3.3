@@ -1,18 +1,18 @@
 {
   "meta": {
     "version": "0.5.0",
-    "generated_at": "2026-12-17T17:59:10+00:00",
+    "generated_at": "2026-12-18T05:42:26+00:00",
     "type": "daily_review_candidates_not_a_news_brief",
     "rights_scope": "descriptive_public_metadata_only",
     "input_mode": "official_metadata",
-    "source_last_success_at": "2026-12-17T17:58:58+00:00",
+    "source_last_success_at": "2026-12-18T05:42:15+00:00",
     "source_age_hours": 0.0,
     "stale_source": false,
     "review_window_hours": 72,
     "reference_window_days": 7,
     "max_daily_candidates": 8,
     "daily_candidate_count": 8,
-    "seven_day_source_titles": 221,
+    "seven_day_source_titles": 206,
     "daily_publishers": 5,
     "active_configured_publishers": 7,
     "uncovered_domains_in_source_audit": 5,
@@ -28,13 +28,13 @@
   },
   "items": [
     {
-      "id": "rss-016c5f4ea8c32b98fcf9cb",
+      "id": "rss-e8baed06479ab7d1ee42bc",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
       "source": "NASA｜News & Technology",
-      "title": "Northern Coalsack Nebula",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
-      "published_at": "2026-12-17T17:13:58+00:00",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair",
+      "published_at": "2026-12-18T05:05:00+00:00",
       "category": "科技",
       "source_kind": "official",
       "evidence_level": "M0",
@@ -44,13 +44,13 @@
       "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
     },
     {
-      "id": "rss-062e90642250e23d208c62",
+      "id": "rss-40cbbed6feb18b02ab1c5b",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
       "source": "NASA｜News & Technology",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
-      "published_at": "2026-12-17T16:52:46+00:00",
+      "title": "A Gold View of the Blue Planet",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+      "published_at": "2026-12-18T05:01:00+00:00",
       "category": "科技",
       "source_kind": "official",
       "evidence_level": "M0",
@@ -58,6 +58,22 @@
       "importance_assessed": false,
       "independent_confirmation": false,
       "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
+    },
+    {
+      "id": "rss-b4976b7971d85a6b7eae4f",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+      "published_at": "2026-12-17T21:55:00+00:00",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "importance_assessed": false,
+      "independent_confirmation": false,
+      "review_prompt": "查核原始研究或產品文件，區分機構宣傳、客觀證據與商業化程度。"
     },
     {
       "id": "rss-f27ef0e3089f0e5a9e0871",
@@ -138,22 +154,6 @@
       "importance_assessed": false,
       "independent_confirmation": false,
       "review_prompt": "查核研究方法、實驗限制、是否通過同儕審查，以及可否獨立重現。"
-    },
-    {
-      "id": "rss-7a76077e391f5d92cd584e",
-      "source_id": "mit-research",
-      "publisher_id": "mit_news",
-      "source": "MIT News｜研究與創新",
-      "title": "From waste to walls: Growing buildings out of seaweed",
-      "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "category": "科技",
-      "source_kind": "institutional_news",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "importance_assessed": false,
-      "independent_confirmation": false,
-      "review_prompt": "查核原始研究或產品文件，區分機構宣傳、客觀證據與商業化程度。"
     }
   ]
 }
