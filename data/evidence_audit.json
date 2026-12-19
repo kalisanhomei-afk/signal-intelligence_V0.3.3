@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-19T05:31:35+00:00",
+    "generated_at": "2026-12-19T17:13:28+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -107,13 +107,13 @@
       "fingerprint": "ebfcd22254c371835bec5e0a"
     },
     {
-      "id": "rss-8af52f8cf0eaf5ebab8576",
+      "id": "rss-0f87f960b20c0ddbf2d1da",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
+      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
       "category": "政治",
-      "published_at": "2026-12-18T14:01:51+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+      "published_at": "2026-12-19T14:10:22+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3e1c57452308f983e6716cec"
+      "fingerprint": "8800d038c7af96e4538a3065"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -182,13 +182,13 @@
       "fingerprint": "e9439bc4478c1d1fc97a30ba"
     },
     {
-      "id": "rss-8181df88ceccdc6a3ea5ad",
+      "id": "rss-fccdc1d37c541ff89a3db4",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "category": "科技",
-      "published_at": "2026-12-19T03:21:02+00:00",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "published_at": "2026-12-19T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "227c59f875ae9c815d11b375"
+      "fingerprint": "a756a2826867527ead0d77e0"
     },
     {
       "id": "rss-f6de8ed04cee1a3953d6b6",
@@ -282,13 +282,13 @@
       "fingerprint": "4e42f5231e8bb75db71e3feb"
     },
     {
-      "id": "rss-41caaab44ea68457d9b519",
+      "id": "rss-8af52f8cf0eaf5ebab8576",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
       "category": "政治",
-      "published_at": "2026-12-18T09:59:05+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+      "published_at": "2026-12-18T14:01:51+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c1dbecd0e10d8616e0c8f6d2"
+      "fingerprint": "3e1c57452308f983e6716cec"
     },
     {
       "id": "rss-0d243129797917448a4614",
