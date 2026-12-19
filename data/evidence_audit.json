@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-18T17:47:15+00:00",
+    "generated_at": "2026-12-19T05:31:35+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -157,13 +157,13 @@
       "fingerprint": "9d4e7c21c79db730bac46153"
     },
     {
-      "id": "rss-b4976b7971d85a6b7eae4f",
+      "id": "rss-62f3be1cf1319430a8bce0",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
       "category": "科技",
-      "published_at": "2026-12-17T21:55:00+00:00",
-      "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+      "published_at": "2026-12-18T18:55:00+00:00",
+      "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -179,16 +179,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "b36cba75f93b5b825873bc93"
+      "fingerprint": "e9439bc4478c1d1fc97a30ba"
     },
     {
-      "id": "rss-82c45dcd57ae4aca7f07cf",
+      "id": "rss-8181df88ceccdc6a3ea5ad",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Space Station Festivities",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "category": "科技",
-      "published_at": "2026-12-18T17:10:13+00:00",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities",
+      "published_at": "2026-12-19T03:21:02+00:00",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c40e9e580e857b1797fe1438"
+      "fingerprint": "227c59f875ae9c815d11b375"
     },
     {
       "id": "rss-f6de8ed04cee1a3953d6b6",
