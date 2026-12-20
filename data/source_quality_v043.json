@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.3",
-    "generated_at": "2026-12-20T05:26:22+00:00",
+    "generated_at": "2026-12-20T17:26:21+00:00",
     "status": "input_coverage_diagnostic_only",
     "rights_scope": "descriptive_public_metadata_only",
     "observed_items": 420,
@@ -17,7 +17,7 @@
       "mit_news",
       "nasa"
     ],
-    "last_collection_success_at": "2026-12-20T05:26:11+00:00",
+    "last_collection_success_at": "2026-12-20T17:26:11+00:00",
     "collection_last_success_age_hours": 0.0,
     "domains_no_observed_publisher": 5,
     "domains_single_publisher": 3,
@@ -134,45 +134,45 @@
   "publisher_activity": [
     {
       "publisher_id": "arxiv",
-      "item_count": 223,
+      "item_count": 221,
       "last_item_published_at": "2026-12-18T05:00:00+00:00",
-      "age_days_of_newest_item": 2.0
+      "age_days_of_newest_item": 2.5
     },
     {
       "publisher_id": "bea",
       "item_count": 3,
       "last_item_published_at": "2026-12-18T13:30:00+00:00",
-      "age_days_of_newest_item": 1.7
+      "age_days_of_newest_item": 2.2
     },
     {
       "publisher_id": "eia",
       "item_count": 4,
       "last_item_published_at": "2026-12-18T14:00:00+00:00",
-      "age_days_of_newest_item": 1.6
+      "age_days_of_newest_item": 2.1
     },
     {
       "publisher_id": "eu_commission",
-      "item_count": 87,
-      "last_item_published_at": "2026-12-19T14:10:22+00:00",
-      "age_days_of_newest_item": 0.6
+      "item_count": 88,
+      "last_item_published_at": "2026-12-20T09:51:15+00:00",
+      "age_days_of_newest_item": 0.3
     },
     {
       "publisher_id": "fed",
       "item_count": 2,
       "last_item_published_at": "2026-12-09T19:00:00+00:00",
-      "age_days_of_newest_item": 10.4
+      "age_days_of_newest_item": 10.9
     },
     {
       "publisher_id": "mit_news",
       "item_count": 14,
       "last_item_published_at": "2026-12-18T18:55:00+00:00",
-      "age_days_of_newest_item": 1.4
+      "age_days_of_newest_item": 1.9
     },
     {
       "publisher_id": "nasa",
-      "item_count": 87,
-      "last_item_published_at": "2026-12-19T05:05:00+00:00",
-      "age_days_of_newest_item": 1.0
+      "item_count": 88,
+      "last_item_published_at": "2026-12-20T05:05:00+00:00",
+      "age_days_of_newest_item": 0.5
     }
   ],
   "benchmark_candidates": [],

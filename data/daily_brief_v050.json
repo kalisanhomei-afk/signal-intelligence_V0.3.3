@@ -1,18 +1,18 @@
 {
   "meta": {
     "version": "0.5.0",
-    "generated_at": "2026-12-20T05:26:22+00:00",
+    "generated_at": "2026-12-20T17:26:21+00:00",
     "type": "daily_review_candidates_not_a_news_brief",
     "rights_scope": "descriptive_public_metadata_only",
     "input_mode": "official_metadata",
-    "source_last_success_at": "2026-12-20T05:26:11+00:00",
+    "source_last_success_at": "2026-12-20T17:26:11+00:00",
     "source_age_hours": 0.0,
     "stale_source": false,
     "review_window_hours": 72,
     "reference_window_days": 7,
     "max_daily_candidates": 8,
     "daily_candidate_count": 8,
-    "seven_day_source_titles": 227,
+    "seven_day_source_titles": 228,
     "daily_publishers": 6,
     "active_configured_publishers": 7,
     "uncovered_domains_in_source_audit": 5,
@@ -27,6 +27,38 @@
     "notice": "這是近72小時可溯源元資料的「選讀候選」，非查證新聞、非全球重大事件排行、非投資建議；來源缺口與時效限制不可由 AI 補寫。"
   },
   "items": [
+    {
+      "id": "rss-39024fe4d6a3c1e949c4db",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+      "published_at": "2026-12-20T09:51:15+00:00",
+      "category": "政治",
+      "source_kind": "official",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "importance_assessed": false,
+      "independent_confirmation": false,
+      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
+    },
+    {
+      "id": "rss-bd4a71a668d5458e7cb9cd",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "source": "NASA｜News & Technology",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "published_at": "2026-12-20T05:05:00+00:00",
+      "category": "科技",
+      "source_kind": "official",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "importance_assessed": false,
+      "independent_confirmation": false,
+      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
+    },
     {
       "id": "rss-0f87f960b20c0ddbf2d1da",
       "source_id": "eu-press",
@@ -60,22 +92,6 @@
       "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
     },
     {
-      "id": "rss-8181df88ceccdc6a3ea5ad",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
-      "published_at": "2026-12-19T03:21:02+00:00",
-      "category": "科技",
-      "source_kind": "official",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "importance_assessed": false,
-      "independent_confirmation": false,
-      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
-    },
-    {
       "id": "rss-62f3be1cf1319430a8bce0",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
@@ -90,22 +106,6 @@
       "importance_assessed": false,
       "independent_confirmation": false,
       "review_prompt": "查核原始研究或產品文件，區分機構宣傳、客觀證據與商業化程度。"
-    },
-    {
-      "id": "rss-8af52f8cf0eaf5ebab8576",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
-      "published_at": "2026-12-18T14:01:51+00:00",
-      "category": "政治",
-      "source_kind": "official",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "importance_assessed": false,
-      "independent_confirmation": false,
-      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
     },
     {
       "id": "rss-4de82571376093e0714ad1",
