@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-20T17:26:17+00:00",
+    "generated_at": "2026-12-21T05:58:54+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-ff11b03203b43ec7e3b2c7",
+      "id": "rss-f26484d5c700084400da09",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+      "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
       "category": "知識",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.27334",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.29852",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a72675736418eeace8caa3b9"
+      "fingerprint": "9b4095ef4ad10873aa100fd2"
     },
     {
       "id": "rss-0041b60e8b8728bbf21b45",
@@ -182,13 +182,13 @@
       "fingerprint": "e9439bc4478c1d1fc97a30ba"
     },
     {
-      "id": "rss-bd4a71a668d5458e7cb9cd",
+      "id": "rss-ec0016d9394cb837a26ea5",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
       "category": "科技",
-      "published_at": "2026-12-20T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "published_at": "2026-12-21T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2f58b5c17cb92c1549ea6604"
+      "fingerprint": "2653f084ce411999b74ba891"
     },
     {
-      "id": "rss-f6de8ed04cee1a3953d6b6",
-      "source_id": "arxiv-robotics",
+      "id": "rss-f1d0dd48a643806e58ebc2",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+      "title": "Cut Generation with Large Language Models and Formal Verification",
       "category": "知識",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.27239",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.29783",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "b536b79f9a43917f976c8594"
+      "fingerprint": "9876a83a5fce1ebf7ea76150"
     },
     {
       "id": "rss-4090e641722bfae2f5288e",
