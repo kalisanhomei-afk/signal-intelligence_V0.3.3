@@ -2,19 +2,121 @@
   "meta": {
     "version": "0.3.4",
     "mode": "official_metadata",
-    "generated_at": "2026-12-21T05:58:47+00:00",
-    "last_attempt_at": "2026-12-21T05:58:47+00:00",
-    "last_success_at": "2026-12-21T05:58:47+00:00",
-    "successful_sources": 8,
+    "generated_at": "2026-12-21T21:12:23+00:00",
+    "last_attempt_at": "2026-12-21T21:12:23+00:00",
+    "last_success_at": "2026-12-21T21:12:23+00:00",
+    "successful_sources": 7,
     "source_count": 8,
-    "status": "healthy",
-    "new_items_in_run": 33,
+    "status": "partial",
+    "new_items_in_run": 8,
     "item_count": 420,
     "retention_days": 45,
     "rights_scope": "descriptive_public_metadata_only",
     "note": "僅公開公告或研究的描述性元資料；不代表全文被查證、來源互為獨立證據，亦非 AI 精選。"
   },
   "items": [
+    {
+      "id": "rss-ce8380ba54cfbae9217925",
+      "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+      "url": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-21T20:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-ef9fd81b1d48ade077aace",
+      "title": "EU natural gas storage levels are the lowest since 2012",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "source_id": "eia-energy",
+      "publisher_id": "eia",
+      "source": "EIA｜Today in Energy",
+      "category": "能源",
+      "source_kind": "official",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-78b4fda866a48c8a9b4a3f",
+      "title": "Daily News 21 / 12 / 2026",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-21T10:24:02+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-add57e10b954262ac3548b",
+      "title": "Study finds the brain knows when its sensory perceptions may be off",
+      "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-4201902a9a0d8ea8b8977d",
+      "title": "Study opens a route toward more sustainable ammonia production",
+      "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "source": "MIT News｜研究與創新",
+      "category": "科技",
+      "source_kind": "institutional_news",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-b56794680b257bc5cc6521",
+      "title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-21T08:56:01+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
     {
       "id": "rss-ec0016d9394cb837a26ea5",
       "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
@@ -47,7 +149,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-f1d0dd48a643806e58ebc2",
@@ -64,7 +166,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-f01835e0942cd430e6c40d",
@@ -81,7 +183,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-eb943fa3c8a3dc85648416",
@@ -98,7 +200,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-ea31194bccc98d6c740390",
@@ -115,7 +217,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-e8a834cfd0828b7460b827",
@@ -132,7 +234,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-e6b31fe8b000c0a827db42",
@@ -149,7 +251,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-d6e6ffcc8c498657206916",
@@ -166,7 +268,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-d11c4e35efba12827e751f",
@@ -183,7 +285,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-d00a0717efd9ef52f33e4d",
@@ -200,7 +302,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-ce5d0edeb0c0f19887a76c",
@@ -217,7 +319,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-b3b5bdbbd059fa9d12aec6",
@@ -234,7 +336,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-b2555c83e8b9b2f29e9bf1",
@@ -251,7 +353,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-a2941c8b49e033d6f1cfc2",
@@ -268,7 +370,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-9a876fcbd75b234f168709",
@@ -285,7 +387,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-996f45fadf850aa0817ea1",
@@ -302,7 +404,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-8af9cbe1af575d7b5e9f41",
@@ -319,7 +421,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-885f8e7aabae343216f462",
@@ -336,7 +438,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-869509f433237b9b7bf837",
@@ -353,7 +455,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-709f3cc424c4d71a87a4e1",
@@ -370,7 +472,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-6d069840e0e77aaf1636a8",
@@ -387,7 +489,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-69fa00c62f8230020f5c4c",
@@ -404,7 +506,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-55f78ff5df3f453bf2f305",
@@ -421,7 +523,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-5247110564b469049b277b",
@@ -438,7 +540,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-4db12deb192df48ff58382",
@@ -455,7 +557,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-4c551bfe5b87f087299758",
@@ -472,7 +574,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-3cec47b0105713039e64d4",
@@ -489,7 +591,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-26867dc18cceb9dcaeb539",
@@ -506,7 +608,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-2650fb467f49a73bea27eb",
@@ -523,7 +625,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-1abed09ed38fabd34f0ea7",
@@ -540,7 +642,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-1118ce33e6292df67cc445",
@@ -557,7 +659,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-00b18fd1a9ccf62e102791",
@@ -574,11 +676,45 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-21T05:58:47+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-f7bc01dabd8ad137892fc5",
+      "title": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
+    },
+    {
+      "id": "rss-ce2d9b43ca09097816108b",
+      "title": "Commission unconditionally approves Toyota's acquisition of joint control of cellcentric alongside Daimler Truck and Volvo",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884",
+      "source_id": "eu-press",
+      "publisher_id": "eu_commission",
+      "source": "European Commission｜政策與國際事務",
+      "category": "政治",
+      "source_kind": "official",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "date_status": "provided",
+      "status": "來源元資料，內容未查證",
+      "verification_state": "原始發布標題／非 AI 精選",
+      "summary": null,
+      "first_seen_at": "2026-12-21T21:12:23+00:00",
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-39024fe4d6a3c1e949c4db",
-      "title": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+      "title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
@@ -591,7 +727,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-20T17:26:11+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-bd4a71a668d5458e7cb9cd",
@@ -625,7 +761,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-19T17:13:21+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-fccdc1d37c541ff89a3db4",
@@ -727,7 +863,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-19T05:31:28+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-82c45dcd57ae4aca7f07cf",
@@ -914,7 +1050,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-4de82571376093e0714ad1",
@@ -931,7 +1067,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-0041b60e8b8728bbf21b45",
@@ -948,7 +1084,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-41caaab44ea68457d9b519",
@@ -965,7 +1101,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-3260c59055ef7d212d9fdb",
@@ -982,7 +1118,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-e8baed06479ab7d1ee42bc",
@@ -1611,7 +1747,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T17:47:08+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-2acd124711420ce39de501",
@@ -1662,7 +1798,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T05:42:15+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-b1fba7af952dba661b6832",
@@ -1679,7 +1815,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-18T05:42:15+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-016c5f4ea8c32b98fcf9cb",
@@ -1781,7 +1917,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-17T17:58:58+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-ce9aa774096457d07d0d0a",
@@ -2155,7 +2291,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-17T06:17:07+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-628359000cd20cb453eb90",
@@ -4824,7 +4960,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-12T05:59:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-a757132f36950068f1f939",
@@ -5436,7 +5572,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-11T06:00:25+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-9425b2b0ce2a3e56a263fe",
@@ -5521,7 +5657,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-11T06:00:25+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-62445b883f7a108d87d10c",
@@ -5640,7 +5776,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-11T06:00:25+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-dbed6396cfc101638a5d40",
@@ -5657,7 +5793,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-11T06:00:25+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-94719f9e9b06464e2b317e",
@@ -5861,7 +5997,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-8855bc9babf29b29ce20c7",
@@ -5878,7 +6014,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-0d243129797917448a4614",
@@ -5895,7 +6031,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-0cb29a2842e762d44194a2",
@@ -5997,7 +6133,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-c57ccff08bf28b0ec372d9",
@@ -6048,7 +6184,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-6a091ce167a2134abfe61e",
@@ -6065,7 +6201,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-2de020c2685f4cabba35a7",
@@ -6099,7 +6235,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-b300192e5bb724c5ce05a1",
@@ -6235,7 +6371,7 @@
       "verification_state": "原始發布標題／非 AI 精選",
       "summary": null,
       "first_seen_at": "2026-12-09T11:47:28+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
+      "last_seen_at": "2026-12-21T21:12:23+00:00"
     },
     {
       "id": "rss-5965e403f868c8555a6ccc",
@@ -7018,142 +7154,6 @@
       "summary": null,
       "first_seen_at": "2026-12-08T23:40:31+00:00",
       "last_seen_at": "2026-12-08T23:40:31+00:00"
-    },
-    {
-      "id": "rss-daa01c76660019daf48e86",
-      "title": "Commissioner Roswall's speech at the event, 'Water for Prosperity'",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2748",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T14:40:27+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-c2b8205f13999243670766",
-      "title": "Commissioner Roswall's speech at the high-level event, ‘Accelerating Progress Towards SDG6: The Approach of the EU Water Resilience Strategy'",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2747",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T14:32:34+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-0249256a52f8ec5435096c",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "source_id": "eia-energy",
-      "publisher_id": "eia",
-      "source": "EIA｜Today in Energy",
-      "category": "能源",
-      "source_kind": "official",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-10T03:25:40+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
-    },
-    {
-      "id": "rss-9d0ff64a91eed71a40f670",
-      "title": "Opening address by Commissioner Dombrovskis at the first meeting of the Simplification Panel",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2745",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T13:49:18+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-565b0f0ad99746bb18f286",
-      "title": "U.S. International Trade in Goods and Services, October 2026",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
-      "source_id": "bea-news",
-      "publisher_id": "bea",
-      "source": "BEA｜美國經濟新聞發布",
-      "category": "財經",
-      "source_kind": "official",
-      "published_at": "2026-12-08T13:30:00+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-21T05:58:47+00:00"
-    },
-    {
-      "id": "rss-0efb961894457d8f1952e5",
-      "title": "Statement by Executive Vice-President Virkkunen and Commissioner McGrath ahead of International Anti-Corruption Day",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T12:39:11+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-d12cbf6d074856374f9b01",
-      "title": "Commissioner Roswall's Statement at the First Plenary of the UN Water Conference 2026",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2741",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T11:34:49+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
-    },
-    {
-      "id": "rss-72e92a0472355a721a4921",
-      "title": "Commissioner Roswall's speech at the event, ‘Water for Prosperity: Partnerships for Investment Readiness, Country Implementation Pathways and Delivery' hosted by the UN Development Programme",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2740",
-      "source_id": "eu-press",
-      "publisher_id": "eu_commission",
-      "source": "European Commission｜政策與國際事務",
-      "category": "政治",
-      "source_kind": "official",
-      "published_at": "2026-12-08T11:26:44+00:00",
-      "date_status": "provided",
-      "status": "來源元資料，內容未查證",
-      "verification_state": "原始發布標題／非 AI 精選",
-      "summary": null,
-      "first_seen_at": "2026-12-08T23:40:31+00:00",
-      "last_seen_at": "2026-12-09T11:47:28+00:00"
     }
   ],
   "sources": [
@@ -7166,9 +7166,9 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 88,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 52,
       "evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
     },
     {
@@ -7180,9 +7180,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 479,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 82,
       "evidence_url": "https://www.bea.gov/help/faq/147"
     },
     {
@@ -7194,9 +7194,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 147,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 103,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7208,9 +7208,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 56,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 43,
       "evidence_url": "https://info.arxiv.org/help/api/tou.html"
     },
     {
@@ -7222,9 +7222,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 126,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 81,
       "evidence_url": "https://www.eia.gov/TODAYINENERGY/about.php"
     },
     {
@@ -7233,12 +7233,12 @@
       "source": "NASA｜News & Technology",
       "source_kind": "official",
       "category": "科技",
-      "ok": true,
-      "count": 10,
-      "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
+      "ok": false,
+      "count": 0,
+      "error": "ValueError: XML rejected: size or DTD/entity not permitted",
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
       "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 255,
+      "latency_ms": 47,
       "evidence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
@@ -7250,9 +7250,9 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 671,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 370,
       "evidence_url": "https://commission.europa.eu/legal-notice_en"
     },
     {
@@ -7264,9 +7264,9 @@
       "ok": true,
       "count": 16,
       "error": null,
-      "last_attempt_at": "2026-12-21T05:58:47+00:00",
-      "last_success_at": "2026-12-21T05:58:47+00:00",
-      "latency_ms": 106,
+      "last_attempt_at": "2026-12-21T21:12:23+00:00",
+      "last_success_at": "2026-12-21T21:12:23+00:00",
+      "latency_ms": 64,
       "evidence_url": "https://news.mit.edu/terms-of-use"
     }
   ]
