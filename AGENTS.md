@@ -18,3 +18,21 @@ Read `docs/CURRENT_STATUS.md` and check current GitHub PRs, branch ancestry, CI,
 
 ## Last action — mandatory
 After real work update the existing `docs/CURRENT_STATUS.md` with branch, PR, commit, automated and live evidence, unresolved blockers, next step, and manual intervention requirement. If unable to write main, open a branch PR and report the precise limitation. Never assert a status update happened without a commit.
+
+# 專案接續與管理
+
+- 以 repo、AGENTS.md、CURRENT_STATUS.md、Issues、PR、CI 及實際部署紀錄為準，不憑對話記憶判斷進度。
+
+- 接續時先唯讀，只查當前任務所需的分支和證據。不得因此觸發派工、測試、Actions 或 Commit。
+
+- 有效的證據直接沿用，不要求重複提供或重新驗證。
+
+- CURRENT_STATUS.md 採精簡覆寫，記錄版本、已完成、剩餘必要工作、阻塞、下一步及證據連結。實質工作完成後更新。
+
+- 原始碼、候選版本和部署版本須可追溯。
+
+- 明確區分規劃、指派、執行、提交、審查、合併、部署及使用者驗收。
+
+- 不得將密碼、金鑰、真實財務資料或個資寫入 repo、Issues、PR 或日誌。
+
+- 不得覆寫、刪除或回退他人未提交或無關的修改。
