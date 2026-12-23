@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-23T06:21:23+00:00",
+    "generated_at": "2026-12-23T19:12:09+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -56,13 +56,13 @@
       "fingerprint": "52609260b3bdad413a7b858d"
     },
     {
-      "id": "rss-0041b60e8b8728bbf21b45",
+      "id": "rss-642deecb2050f049a71708",
       "source_id": "bea-news",
       "publisher_id": "bea",
-      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
       "category": "財經",
-      "published_at": "2026-12-18T13:30:00+00:00",
-      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
       "source_role": "第一手統計機構",
       "evidence_kind": "官方統計發布元資料",
       "evidence_level": "M0",
@@ -78,7 +78,7 @@
         "有沒有可信的獨立解讀及不同假設？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "1ca25400d55559a640d66642"
+      "fingerprint": "0d0c8f06264e1dba3fbda451"
     },
     {
       "id": "rss-ef9fd81b1d48ade077aace",
@@ -106,13 +106,13 @@
       "fingerprint": "8ff8004fc43686349545c188"
     },
     {
-      "id": "rss-775d1fa19136cc0104a3bd",
+      "id": "rss-03544da3099dcbeaafe3f4",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Daily News 22 / 12 / 2026",
+      "title": "Daily News 23 / 12 / 2026",
       "category": "政治",
-      "published_at": "2026-12-22T10:37:35+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2910",
+      "published_at": "2026-12-23T10:35:26+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -128,16 +128,16 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "e56c43bbf3b4d61371bba2bb"
+      "fingerprint": "67d24c5ea9d212bdc4e8ca16"
     },
     {
-      "id": "rss-e916500591b98659894ed7",
+      "id": "rss-69a10536a2b6ea78b850a8",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "The top 10 MIT discoveries of 2026",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
       "category": "科技",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "url": "https://news.mit.edu/2026/mit-top-research-stories-1222",
+      "published_at": "2026-12-23T17:30:00+00:00",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -153,16 +153,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "254c04d2981f24f205cf3f85"
+      "fingerprint": "c5fda249793e90822f9123b6"
     },
     {
-      "id": "rss-988c4b7e1b97496810abfe",
+      "id": "rss-803ab0e0959c7e0ccdb4b8",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
       "category": "科技",
-      "published_at": "2026-12-23T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+      "published_at": "2026-12-23T17:00:09+00:00",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,7 +178,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7d51a288d0e07abbf98ba7b7"
+      "fingerprint": "8c60a9f734587843980f7ec6"
     },
     {
       "id": "rss-ea14a8503f4250d906a1e3",
@@ -206,13 +206,13 @@
       "fingerprint": "c2bb70e47f1136000aae4c1e"
     },
     {
-      "id": "rss-4090e641722bfae2f5288e",
+      "id": "rss-0a11a822f06787a606c099",
       "source_id": "bea-news",
       "publisher_id": "bea",
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "title": "Personal Income and Outlays, November 2026",
       "category": "財經",
-      "published_at": "2026-12-10T13:30:00+00:00",
-      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "published_at": "2026-12-23T13:30:00+00:00",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "source_role": "第一手統計機構",
       "evidence_kind": "官方統計發布元資料",
       "evidence_level": "M0",
@@ -228,7 +228,7 @@
         "有沒有可信的獨立解讀及不同假設？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2e85081345b3f4a9a0a92491"
+      "fingerprint": "a515250e697201a76751aab4"
     },
     {
       "id": "rss-4de82571376093e0714ad1",
@@ -256,13 +256,13 @@
       "fingerprint": "ebfcd22254c371835bec5e0a"
     },
     {
-      "id": "rss-86d115ada0dc23eca5e0b6",
+      "id": "rss-a5b84d1f8add5013b6b8cd",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 January 2027)",
+      "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
       "category": "政治",
-      "published_at": "2026-12-22T09:29:09+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2909",
+      "published_at": "2026-12-23T09:53:25+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -278,16 +278,16 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "621842b5a8ef72af7177980e"
+      "fingerprint": "e15f8bfd44d200424d860f5c"
     },
     {
-      "id": "rss-253530a76ce893de8e0cbb",
+      "id": "rss-3b8b12fe814b98b369c99a",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "title": "Study may explain how the adult brain can learn new information quickly",
       "category": "科技",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "published_at": "2026-12-23T16:00:00+00:00",
+      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -303,16 +303,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2cd0a5a2b34c5d28c9ea9c2c"
+      "fingerprint": "3cf72570d65909fdb739fe62"
     },
     {
-      "id": "rss-b3702741fa6ab8b4f65608",
+      "id": "rss-c7592ccca70db9e424331b",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
       "category": "科技",
-      "published_at": "2026-12-22T22:28:49+00:00",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "published_at": "2026-12-23T16:02:41+00:00",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -328,7 +328,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "06a425ab29275bf2c37ed4ec"
+      "fingerprint": "0a66e4c5cfffc3e6e358846e"
     }
   ]
 }
