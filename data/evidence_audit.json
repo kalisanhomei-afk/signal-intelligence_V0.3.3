@@ -1,19 +1,18 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-22T19:31:38+00:00",
+    "generated_at": "2026-12-23T06:21:23+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
     "input_candidate_count": 12,
     "excluded_count": 0,
-    "publisher_count": 7,
+    "publisher_count": 6,
     "publishers": [
       "arxiv",
       "bea",
       "eia",
       "eu_commission",
-      "fed",
       "mit_news",
       "nasa"
     ],
@@ -32,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-eb81d036c47e5a0dbaed11",
-      "source_id": "arxiv-ai",
+      "id": "rss-ecbd455317a57cb3d47bd9",
+      "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "title": "Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents",
       "category": "知識",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.31537",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.35882",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +53,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f0c82d148d0072a168c065dc"
+      "fingerprint": "52609260b3bdad413a7b858d"
     },
     {
       "id": "rss-0041b60e8b8728bbf21b45",
@@ -132,38 +131,13 @@
       "fingerprint": "e56c43bbf3b4d61371bba2bb"
     },
     {
-      "id": "rss-8855bc9babf29b29ce20c7",
-      "source_id": "fed-monetary",
-      "publisher_id": "fed",
-      "title": "Federal Reserve issues FOMC statement",
-      "category": "財經",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source_role": "第一手政策機構",
-      "evidence_kind": "官方發布元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對原始聲明／會議紀錄全文？",
-        "是否區分決策日期、發布時間與市場預期？",
-        "是否有獨立報導確認關鍵細節？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "9d4e7c21c79db730bac46153"
-    },
-    {
-      "id": "rss-253530a76ce893de8e0cbb",
+      "id": "rss-e916500591b98659894ed7",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "title": "The top 10 MIT discoveries of 2026",
       "category": "科技",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "url": "https://news.mit.edu/2026/mit-top-research-stories-1222",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -179,16 +153,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2cd0a5a2b34c5d28c9ea9c2c"
+      "fingerprint": "254c04d2981f24f205cf3f85"
     },
     {
-      "id": "rss-ec0016d9394cb837a26ea5",
+      "id": "rss-988c4b7e1b97496810abfe",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "category": "科技",
-      "published_at": "2026-12-21T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+      "published_at": "2026-12-23T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +178,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2653f084ce411999b74ba891"
+      "fingerprint": "7d51a288d0e07abbf98ba7b7"
     },
     {
-      "id": "rss-e745d2257ed64bda342a44",
-      "source_id": "arxiv-robotics",
+      "id": "rss-ea14a8503f4250d906a1e3",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+      "title": "FlipPy: Pythonic Probabilistic Programming",
       "category": "知識",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.31680",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.35808",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +203,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "459cfbed1bd3aa80b80b9e1e"
+      "fingerprint": "c2bb70e47f1136000aae4c1e"
     },
     {
       "id": "rss-4090e641722bfae2f5288e",
@@ -307,15 +281,15 @@
       "fingerprint": "621842b5a8ef72af7177980e"
     },
     {
-      "id": "rss-0d243129797917448a4614",
-      "source_id": "fed-monetary",
-      "publisher_id": "fed",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "category": "財經",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "source_role": "第一手政策機構",
-      "evidence_kind": "官方發布元資料",
+      "id": "rss-253530a76ce893de8e0cbb",
+      "source_id": "mit-research",
+      "publisher_id": "mit_news",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "category": "科技",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "source_role": "研究機構自有新聞編輯室",
+      "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
       "verification_status": "未查證",
       "reading_scope": "僅公開標題、日期、來源連結",
@@ -324,12 +298,37 @@
       "independent_confirmation_count": 0,
       "importance_assessed": false,
       "questions": [
-        "是否核對原始聲明／會議紀錄全文？",
-        "是否區分決策日期、發布時間與市場預期？",
-        "是否有獨立報導確認關鍵細節？"
+        "是否核對研究原始論文、方法、數據與限制？",
+        "是否有同儕審查、外部複現或第三方報導？",
+        "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c6e3ecdb119e7eab259a9c09"
+      "fingerprint": "2cd0a5a2b34c5d28c9ea9c2c"
+    },
+    {
+      "id": "rss-b3702741fa6ab8b4f65608",
+      "source_id": "nasa-news",
+      "publisher_id": "nasa",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "category": "科技",
+      "published_at": "2026-12-22T22:28:49+00:00",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+      "source_role": "第一手航太科研機構",
+      "evidence_kind": "航太與技術機構公開消息標題元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對 NASA 原始新聞及任務紀錄？",
+        "是研究、測試、實際部署或商業化？",
+        "相關成果有無獨立測試或第三方研究？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "06a425ab29275bf2c37ed4ec"
     }
   ]
 }
