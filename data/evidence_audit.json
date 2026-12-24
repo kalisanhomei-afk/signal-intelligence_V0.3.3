@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-23T19:12:09+00:00",
+    "generated_at": "2026-12-24T06:30:17+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -31,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-ecbd455317a57cb3d47bd9",
+      "id": "rss-fbcef793bf7393e2f2d4ac",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents",
+      "title": "Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks",
       "category": "知識",
-      "published_at": "2026-12-23T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.35882",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.38039",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -53,7 +53,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "52609260b3bdad413a7b858d"
+      "fingerprint": "f7e549bf1b1e4d1352901987"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -131,13 +131,13 @@
       "fingerprint": "67d24c5ea9d212bdc4e8ca16"
     },
     {
-      "id": "rss-69a10536a2b6ea78b850a8",
+      "id": "rss-b9a7f800003c3abfb13464",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Physicists use light to “see” an atom, without actually illuminating it",
+      "title": "Wage inequality among members hinders unions",
       "category": "科技",
-      "published_at": "2026-12-23T17:30:00+00:00",
-      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "url": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -153,16 +153,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c5fda249793e90822f9123b6"
+      "fingerprint": "5c8e7f1f05ac48f5b8c83a5a"
     },
     {
-      "id": "rss-803ab0e0959c7e0ccdb4b8",
+      "id": "rss-4726f306e31c9b936b662a",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "category": "科技",
-      "published_at": "2026-12-23T17:00:09+00:00",
-      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "published_at": "2026-12-24T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,16 +178,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8c60a9f734587843980f7ec6"
+      "fingerprint": "73f8c786ba2b597d55ec1887"
     },
     {
-      "id": "rss-ea14a8503f4250d906a1e3",
+      "id": "rss-f9452ea1d182c55bb40ea3",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "FlipPy: Pythonic Probabilistic Programming",
+      "title": "Small Language Models as Autonomous Operational Agents",
       "category": "知識",
-      "published_at": "2026-12-23T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.35808",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.38017",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -203,7 +203,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "c2bb70e47f1136000aae4c1e"
+      "fingerprint": "7d67ab7998b49b821a3bc854"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
@@ -281,13 +281,13 @@
       "fingerprint": "e15f8bfd44d200424d860f5c"
     },
     {
-      "id": "rss-3b8b12fe814b98b369c99a",
+      "id": "rss-69a10536a2b6ea78b850a8",
       "source_id": "mit-research",
       "publisher_id": "mit_news",
-      "title": "Study may explain how the adult brain can learn new information quickly",
+      "title": "Physicists use light to “see” an atom, without actually illuminating it",
       "category": "科技",
-      "published_at": "2026-12-23T16:00:00+00:00",
-      "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+      "published_at": "2026-12-23T17:30:00+00:00",
+      "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
       "source_role": "研究機構自有新聞編輯室",
       "evidence_kind": "MIT 自有研究報導標題元資料",
       "evidence_level": "M0",
@@ -303,16 +303,16 @@
         "研究結果與商業部署或規模化是否有證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3cf72570d65909fdb739fe62"
+      "fingerprint": "c5fda249793e90822f9123b6"
     },
     {
-      "id": "rss-c7592ccca70db9e424331b",
+      "id": "rss-617acfb039327dbce34cdd",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "category": "科技",
-      "published_at": "2026-12-23T16:02:41+00:00",
-      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "published_at": "2026-12-23T22:42:08+00:00",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -328,7 +328,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "0a66e4c5cfffc3e6e358846e"
+      "fingerprint": "262f94da7d9332b9c317d700"
     }
   ]
 }
