@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "0.4.2",
-    "generated_at": "2026-12-24T19:01:57+00:00",
+    "generated_at": "2026-12-25T06:38:52+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "primary_metadata_enrichment_only",
     "candidate_count": 12,
     "publisher_count": 6,
     "m0_count": 10,
     "m0a_count": 2,
-    "fetched_in_run": 0,
-    "api_queries_this_run": 0,
+    "fetched_in_run": 2,
+    "api_queries_this_run": 1,
     "api_errors": [],
     "verified_claims": 0,
     "independently_confirmed_claims": 0,
@@ -27,13 +27,13 @@
   },
   "items": [
     {
-      "id": "rss-fbcef793bf7393e2f2d4ac",
-      "source_id": "arxiv-robotics",
+      "id": "rss-f4a325a1a09b48ea3d43aa",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks",
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
       "category": "知識",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.38039",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -49,14 +49,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f7e549bf1b1e4d1352901987",
-      "author_abstract": "6-DoF grasping in clutter requires both pose generation and quality estimation. Modern detectors achieve strong pose generation, yet inaccurate quality estimation remains the primary bottleneck to reliable execution. While post-hoc re-ranking alleviates this bottleneck, existing methods rely on detector-specific pose distributions, which limits generalization. We develop GENRE, an efficient, scalable multi-detector training and benchmarking framework. Within GENRE, we propose GE-HGN, a lightweight, plug-and-play generalist estimator that models gripper-surface geometry with an equivariant heterogeneous graph network. On GraspNet-1Billion, it beats 18 baselines and raises average precision (AP) by +13.7/+11.1 on RealSense/Kinect. On EconomicGrasp, it adds +11.3/+11.0 to 63.3/56.2. In zero-shot transfer, it gains +14.8/+10.7 on unseen detectors, +4.6/+4.4 on GraspClutter6D, and +14.3% in real-world success.",
+      "fingerprint": "229e79b45e2388de2afa7d26",
+      "author_abstract": "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.38039",
+      "metadata_record_url": "https://arxiv.org/abs/2612.39937",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-24T06:30:22+00:00"
+      "metadata_retrieved_at": "2026-12-25T06:38:52+00:00"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -204,13 +204,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-f9452ea1d182c55bb40ea3",
+      "id": "rss-ebf483e09d0479babda85c",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Small Language Models as Autonomous Operational Agents",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "category": "知識",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.38017",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -226,14 +226,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7d67ab7998b49b821a3bc854",
-      "author_abstract": "Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal domain documents with Reinforcement Learning with Verifiable Rewards (RLVR) via GRPO against a reference-grounded judge, preceded by a diagnostic establishing that reward, rather than further imitation, is the instrument the model's deficit calls for: across 337 incident reports the domain-adapted model's deficit tracks how much it must infer rather than what it knows, and its shortfalls are failures of precision rather than direction. Trained on 9{,}400 expert trajectories and evaluated as the planner in a live workflow over 160 paired incidents, the model raises mean end-to-end quality from 5.72 to 6.53 out of 10 ($p = 1.1\\times10^{-5}$) and lifts the share of incidents clearing the actionable bar from 37\\% to 60\\%. A planner ablation over 561 incidents postdating the training cutoff detects no difference between the 8B model, invoked once with retrieval withheld, and a retrieval-augmented frontier planner on cause identification and next-action accuracy ($p = 0.073$ and $p = 0.628$); these tests bound a difference rather than establish equivalence. Stratification localizes the residual deficit to one operation --- resolving an aggregate descriptor into the elements it currently contains --- which is dynamic state that does not belong in model weights. Our run settles at a KL divergence of ${\\sim}0.10$ without degenerating.",
+      "fingerprint": "a8f28ca3abc4fccd98abeb89",
+      "author_abstract": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provided with attention measurements, Fable 5.2 and Opus 5.5 answered correctly on every attempt under both prompts. Across four ESM-2 model sizes, Opus 5.5 recovered 99.6% of the scrambled amino-acid assignments and identified 85% of the top attention heads for residue contacts in the largest model. In this study, we show how to disentangle the contributions of model weights, reference labels and prior knowledge to an agent's interpretation. By linking features such as residue contacts to individual components of biological foundation models, we can turn observations about what these models have learned into measurable hypotheses about how they make predictions.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.38017",
+      "metadata_record_url": "https://arxiv.org/abs/2612.39780",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-24T06:30:22+00:00"
+      "metadata_retrieved_at": "2026-12-25T06:38:52+00:00"
     },
     {
       "id": "rss-0a11a822f06787a606c099",

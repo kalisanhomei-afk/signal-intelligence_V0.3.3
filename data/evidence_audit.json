@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-24T19:01:53+00:00",
+    "generated_at": "2026-12-25T06:38:48+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -31,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-fbcef793bf7393e2f2d4ac",
-      "source_id": "arxiv-robotics",
+      "id": "rss-f4a325a1a09b48ea3d43aa",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Towards Generalist 6-DoF Grasp Quality Estimation via Equivariant Heterogeneous Graph Networks",
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
       "category": "知識",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.38039",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.39937",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -53,7 +53,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f7e549bf1b1e4d1352901987"
+      "fingerprint": "229e79b45e2388de2afa7d26"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -181,13 +181,13 @@
       "fingerprint": "73f8c786ba2b597d55ec1887"
     },
     {
-      "id": "rss-f9452ea1d182c55bb40ea3",
+      "id": "rss-ebf483e09d0479babda85c",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Small Language Models as Autonomous Operational Agents",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "category": "知識",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.38017",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -203,7 +203,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "7d67ab7998b49b821a3bc854"
+      "fingerprint": "a8f28ca3abc4fccd98abeb89"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
