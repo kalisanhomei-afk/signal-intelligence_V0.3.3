@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-25T06:38:48+00:00",
+    "generated_at": "2026-12-25T18:53:54+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -106,13 +106,13 @@
       "fingerprint": "8ff8004fc43686349545c188"
     },
     {
-      "id": "rss-ad100861fbff2dd1d33d19",
+      "id": "rss-b7fb8a809bc99f36cd17c1",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
+      "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
       "category": "政治",
-      "published_at": "2026-12-23T17:33:49+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
+      "published_at": "2026-12-25T11:29:43+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -128,7 +128,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "af1ef7fbe78e1d5c467aa76b"
+      "fingerprint": "d8d6c4f02186853e88c59efe"
     },
     {
       "id": "rss-dc82b79dca9f9bc79abe84",
@@ -256,13 +256,13 @@
       "fingerprint": "ebfcd22254c371835bec5e0a"
     },
     {
-      "id": "rss-03544da3099dcbeaafe3f4",
+      "id": "rss-ad100861fbff2dd1d33d19",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Daily News 23 / 12 / 2026",
+      "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
       "category": "政治",
-      "published_at": "2026-12-23T10:35:26+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2921",
+      "published_at": "2026-12-23T17:33:49+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -278,7 +278,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "67d24c5ea9d212bdc4e8ca16"
+      "fingerprint": "af1ef7fbe78e1d5c467aa76b"
     },
     {
       "id": "rss-5fcb042aa77f3d490458c3",
