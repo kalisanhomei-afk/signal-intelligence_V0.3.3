@@ -1,19 +1,19 @@
 {
   "meta": {
     "version": "0.5.0",
-    "generated_at": "2026-12-26T17:46:40+00:00",
+    "generated_at": "2026-12-27T06:11:57+00:00",
     "type": "daily_review_candidates_not_a_news_brief",
     "rights_scope": "descriptive_public_metadata_only",
     "input_mode": "official_metadata",
-    "source_last_success_at": "2026-12-26T17:46:30+00:00",
+    "source_last_success_at": "2026-12-27T06:11:15+00:00",
     "source_age_hours": 0.0,
     "stale_source": false,
     "review_window_hours": 72,
     "reference_window_days": 7,
     "max_daily_candidates": 8,
-    "daily_candidate_count": 6,
-    "seven_day_source_titles": 216,
-    "daily_publishers": 4,
+    "daily_candidate_count": 5,
+    "seven_day_source_titles": 215,
+    "daily_publishers": 3,
     "active_configured_publishers": 7,
     "uncovered_domains_in_source_audit": 5,
     "invalid_dates_skipped": 0,
@@ -106,22 +106,6 @@
       "importance_assessed": false,
       "independent_confirmation": false,
       "review_prompt": "查核原始研究或產品文件，區分機構宣傳、客觀證據與商業化程度。"
-    },
-    {
-      "id": "rss-4726f306e31c9b936b662a",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "source": "NASA｜News & Technology",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
-      "published_at": "2026-12-24T05:05:00+00:00",
-      "category": "科技",
-      "source_kind": "official",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "importance_assessed": false,
-      "independent_confirmation": false,
-      "review_prompt": "查核公告範圍、生效時間及是否存在後續修訂；官方發布不等於獨立驗證。"
     }
   ]
 }
