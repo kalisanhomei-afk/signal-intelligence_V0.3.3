@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-29T07:30:02+00:00",
+    "generated_at": "2026-12-29T20:15:27+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -31,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-f4a325a1a09b48ea3d43aa",
-      "source_id": "arxiv-ai",
+      "id": "rss-ff8ad93880981dd2950253",
+      "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "title": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
       "category": "知識",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.39937",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.41612",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -53,7 +53,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "229e79b45e2388de2afa7d26"
+      "fingerprint": "12f6a4e0c0c29b4e288d9ffc"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -81,13 +81,13 @@
       "fingerprint": "0d0c8f06264e1dba3fbda451"
     },
     {
-      "id": "rss-ef9fd81b1d48ade077aace",
+      "id": "rss-db6e17340b34ef2477e798",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "EU natural gas storage levels are the lowest since 2012",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "category": "能源",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -103,13 +103,13 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8ff8004fc43686349545c188"
+      "fingerprint": "d0262878868b007b9b639cf6"
     },
     {
       "id": "rss-1f305797f9952022b35443",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement von der Leyen on Cuba",
+      "title": "Statement by President von der Leyen on Cuba",
       "category": "政治",
       "published_at": "2026-12-28T15:10:48+00:00",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
@@ -128,7 +128,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "11a0b1fc3346064e0d856539"
+      "fingerprint": "13ea6acabe155760d935b6cb"
     },
     {
       "id": "rss-dc82b79dca9f9bc79abe84",
@@ -156,13 +156,13 @@
       "fingerprint": "d8ea962e98c1d4cfc2a63ef0"
     },
     {
-      "id": "rss-414b054362197340b77f3c",
+      "id": "rss-b9870d5321bf4953a84026",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "title": "Dramatic, Colorful Scene in Orion A",
       "category": "科技",
-      "published_at": "2026-12-29T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+      "published_at": "2026-12-29T15:23:02+00:00",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,16 +178,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3321b49a90edd5eb1d1365d8"
+      "fingerprint": "54458bfa53744cad2d767d82"
     },
     {
-      "id": "rss-ebf483e09d0479babda85c",
+      "id": "rss-fcf2f6358d0f1da960cdec",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "title": "AfterSWE: What Coding Agents Leave Behind",
       "category": "知識",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.39780",
+      "published_at": "2026-12-29T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.41689",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -203,7 +203,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "a8f28ca3abc4fccd98abeb89"
+      "fingerprint": "8c840722f236478487eb73cb"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
@@ -231,13 +231,13 @@
       "fingerprint": "a515250e697201a76751aab4"
     },
     {
-      "id": "rss-4de82571376093e0714ad1",
+      "id": "rss-ef9fd81b1d48ade077aace",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "title": "EU natural gas storage levels are the lowest since 2012",
       "category": "能源",
-      "published_at": "2026-12-18T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -253,7 +253,7 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "ebfcd22254c371835bec5e0a"
+      "fingerprint": "8ff8004fc43686349545c188"
     },
     {
       "id": "rss-6e30cea87648ede9ba9d0b",
@@ -306,13 +306,13 @@
       "fingerprint": "c40393197747945facd1a905"
     },
     {
-      "id": "rss-25e507598ef424c6738947",
+      "id": "rss-414b054362197340b77f3c",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Counting Down to 2027: Three",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "category": "科技",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three",
+      "published_at": "2026-12-29T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -328,7 +328,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "18382ae4896cea5175234cba"
+      "fingerprint": "3321b49a90edd5eb1d1365d8"
     }
   ]
 }
