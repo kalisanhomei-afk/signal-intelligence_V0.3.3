@@ -1,18 +1,19 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-30T06:56:36+00:00",
+    "generated_at": "2026-12-30T19:47:24+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
     "input_candidate_count": 12,
     "excluded_count": 0,
-    "publisher_count": 6,
+    "publisher_count": 7,
     "publishers": [
       "arxiv",
       "bea",
       "eia",
       "eu_commission",
+      "fed",
       "mit_news",
       "nasa"
     ],
@@ -81,13 +82,13 @@
       "fingerprint": "0d0c8f06264e1dba3fbda451"
     },
     {
-      "id": "rss-db6e17340b34ef2477e798",
+      "id": "rss-375275beb3611e0287f9df",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
       "category": "能源",
-      "published_at": "2026-12-29T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -103,16 +104,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d0262878868b007b9b639cf6"
+      "fingerprint": "e25af996287bbcd635aa75d4"
     },
     {
-      "id": "rss-1f305797f9952022b35443",
+      "id": "rss-c79297a33965b0beeac124",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Statement by President von der Leyen on Cuba",
+      "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
       "category": "政治",
-      "published_at": "2026-12-28T15:10:48+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -128,7 +129,32 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "13ea6acabe155760d935b6cb"
+      "fingerprint": "3d3a284a4ce3deef6ae3c30a"
+    },
+    {
+      "id": "rss-8fae97a2f64f62a70a87a2",
+      "source_id": "fed-monetary",
+      "publisher_id": "fed",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "category": "財經",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source_role": "第一手政策機構",
+      "evidence_kind": "官方發布元資料",
+      "evidence_level": "M0",
+      "verification_status": "未查證",
+      "reading_scope": "僅公開標題、日期、來源連結",
+      "body_read": false,
+      "peer_review_confirmed": false,
+      "independent_confirmation_count": 0,
+      "importance_assessed": false,
+      "questions": [
+        "是否核對原始聲明／會議紀錄全文？",
+        "是否區分決策日期、發布時間與市場預期？",
+        "是否有獨立報導確認關鍵細節？"
+      ],
+      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
+      "fingerprint": "b8b3a3ac2f2b1d5666020ab9"
     },
     {
       "id": "rss-dc82b79dca9f9bc79abe84",
@@ -156,13 +182,13 @@
       "fingerprint": "d8ea962e98c1d4cfc2a63ef0"
     },
     {
-      "id": "rss-60901791c046bce4e1d90e",
+      "id": "rss-b399d951cfdba3ab12ca83",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "category": "科技",
-      "published_at": "2026-12-30T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
+      "published_at": "2026-12-30T19:21:39+00:00",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,7 +204,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "fdf2c0fd4537f772ce2f0c22"
+      "fingerprint": "82a1fc141b299a681e0d0963"
     },
     {
       "id": "rss-ee194be26e9fffa398b65a",
@@ -231,13 +257,13 @@
       "fingerprint": "a515250e697201a76751aab4"
     },
     {
-      "id": "rss-ef9fd81b1d48ade077aace",
+      "id": "rss-db6e17340b34ef2477e798",
       "source_id": "eia-energy",
       "publisher_id": "eia",
-      "title": "EU natural gas storage levels are the lowest since 2012",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
       "category": "能源",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
       "source_role": "第一手能源統計機構",
       "evidence_kind": "能源統計與分析機構公開標題元資料",
       "evidence_level": "M0",
@@ -253,16 +279,16 @@
         "有無其他機構或市場資料交叉驗證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8ff8004fc43686349545c188"
+      "fingerprint": "d0262878868b007b9b639cf6"
     },
     {
-      "id": "rss-6e30cea87648ede9ba9d0b",
+      "id": "rss-71c06b73467554dd239b30",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+      "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
       "category": "政治",
-      "published_at": "2026-12-27T23:00:00+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -278,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "5511a7587cc7ce9e0f12e79c"
+      "fingerprint": "f8839ea06e76628665ce0bb5"
     },
     {
       "id": "rss-5fcb042aa77f3d490458c3",
@@ -304,31 +330,6 @@
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
       "fingerprint": "c40393197747945facd1a905"
-    },
-    {
-      "id": "rss-3a51dac993e3d0840b8ff4",
-      "source_id": "nasa-news",
-      "publisher_id": "nasa",
-      "title": "Counting Down to 2027: Two",
-      "category": "科技",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
-      "source_role": "第一手航太科研機構",
-      "evidence_kind": "航太與技術機構公開消息標題元資料",
-      "evidence_level": "M0",
-      "verification_status": "未查證",
-      "reading_scope": "僅公開標題、日期、來源連結",
-      "body_read": false,
-      "peer_review_confirmed": false,
-      "independent_confirmation_count": 0,
-      "importance_assessed": false,
-      "questions": [
-        "是否核對 NASA 原始新聞及任務紀錄？",
-        "是研究、測試、實際部署或商業化？",
-        "相關成果有無獨立測試或第三方研究？"
-      ],
-      "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "61bc9fbb5e772440a8c52019"
     }
   ]
 }
