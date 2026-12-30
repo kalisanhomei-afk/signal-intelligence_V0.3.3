@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-29T20:15:27+00:00",
+    "generated_at": "2026-12-30T06:56:36+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -31,13 +31,13 @@
   },
   "items": [
     {
-      "id": "rss-ff8ad93880981dd2950253",
+      "id": "rss-fd1c50115ebbf170b14f13",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
+      "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
       "category": "知識",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.41612",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.45884",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -53,7 +53,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "12f6a4e0c0c29b4e288d9ffc"
+      "fingerprint": "d52d2fd4ae47ed2106ff0499"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -156,13 +156,13 @@
       "fingerprint": "d8ea962e98c1d4cfc2a63ef0"
     },
     {
-      "id": "rss-b9870d5321bf4953a84026",
+      "id": "rss-60901791c046bce4e1d90e",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Dramatic, Colorful Scene in Orion A",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "category": "科技",
-      "published_at": "2026-12-29T15:23:02+00:00",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+      "published_at": "2026-12-30T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -178,16 +178,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "54458bfa53744cad2d767d82"
+      "fingerprint": "fdf2c0fd4537f772ce2f0c22"
     },
     {
-      "id": "rss-fcf2f6358d0f1da960cdec",
+      "id": "rss-ee194be26e9fffa398b65a",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
       "category": "知識",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.41689",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.45601",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -203,7 +203,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8c840722f236478487eb73cb"
+      "fingerprint": "5b4468f6b66751109caa27af"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
@@ -306,13 +306,13 @@
       "fingerprint": "c40393197747945facd1a905"
     },
     {
-      "id": "rss-414b054362197340b77f3c",
+      "id": "rss-3a51dac993e3d0840b8ff4",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "title": "Counting Down to 2027: Two",
       "category": "科技",
-      "published_at": "2026-12-29T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -328,7 +328,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3321b49a90edd5eb1d1365d8"
+      "fingerprint": "61bc9fbb5e772440a8c52019"
     }
   ]
 }

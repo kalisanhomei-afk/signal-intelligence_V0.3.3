@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.2",
-    "generated_at": "2026-12-29T20:15:31+00:00",
+    "generated_at": "2026-12-30T06:56:40+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "primary_metadata_enrichment_only",
     "candidate_count": 12,
@@ -27,13 +27,13 @@
   },
   "items": [
     {
-      "id": "rss-ff8ad93880981dd2950253",
+      "id": "rss-fd1c50115ebbf170b14f13",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
+      "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
       "category": "知識",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.41612",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.45884",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -49,14 +49,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "12f6a4e0c0c29b4e288d9ffc",
-      "author_abstract": "Magnetically actuated flexible structures and soft robots exhibit rich nonlinear dynamic behaviors arising from large deformations, geometric nonlinearities, and time-varying magnetic excitation. Accurately characterizing their periodic responses, bifurcations, and stability is essential for understanding their dynamic behavior and improving robotic performance. In this work, we develop a unified computational framework combining discrete differential geometry (DDG) and the harmonic balance method (HBM) for analyzing the nonlinear periodic dynamics of magnetically actuated flexible structures and soft robots. The framework incorporates geometrically nonlinear structural models and magneto-mechanical coupling into HBM through an alternating frequency--time procedure. Pseudo-arclength continuation and Floquet analysis are further employed to trace nonlinear frequency-response branches and evaluate their stability. The proposed framework is first demonstrated through four representative structural examples, including a planar magnetic rod, a spatial helical rod, a magnetic plate, and a two-dimensional continuum joint. The results reveal a range of nonlinear dynamic phenomena, including nonlinear resonance, coexisting periodic solutions, fold bifurcations, and stable period-doubled responses. The framework is further extended to magnetic soft robotic locomotion by incorporating velocity-dependent environmental interactions and a relative-periodic formulation that simultaneously determines periodic deformation and mean translational velocity. Two robotic examples, involving magnetic swimming and crawling, demonstrate the prediction of steady locomotion driven by anisotropic fluid drag and frictional contact, respectively. Harmonic convergence studies and comparisons with independent time-domain integration verify the accuracy of the computed periodic responses and locomotion speeds.",
+      "fingerprint": "d52d2fd4ae47ed2106ff0499",
+      "author_abstract": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight. The experimental work is based on two Logitech C615 webcams, separated by 0.25 m, that capture 1280 X 720 image pairs. After calibration and rectification, dense disparity is converted into metric depth and a three-dimensional point cloud. The reconstruction estimates visible dimensions, obstacle locations, opening widths, and flight clearances. Experiments compare these estimates with physical measurements and examine the effects of range, lighting, surface texture, and stereo-matching quality. The study assesses whether consumer cameras can provide useful local spatial information for indoor UAV path planning.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.41612",
+      "metadata_record_url": "https://arxiv.org/abs/2612.45884",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-29T20:15:31+00:00"
+      "metadata_retrieved_at": "2026-12-30T06:56:40+00:00"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -175,13 +175,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-b9870d5321bf4953a84026",
+      "id": "rss-60901791c046bce4e1d90e",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "Dramatic, Colorful Scene in Orion A",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "category": "科技",
-      "published_at": "2026-12-29T15:23:02+00:00",
-      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+      "published_at": "2026-12-30T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -197,20 +197,20 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "54458bfa53744cad2d767d82",
+      "fingerprint": "fdf2c0fd4537f772ce2f0c22",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
       "original_document_verified": false
     },
     {
-      "id": "rss-fcf2f6358d0f1da960cdec",
+      "id": "rss-ee194be26e9fffa398b65a",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
       "category": "知識",
-      "published_at": "2026-12-29T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.41689",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.45601",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -226,14 +226,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "8c840722f236478487eb73cb",
-      "author_abstract": "A coding agent asked to make a list easier to search might add a filter, change the default sort order, or do both. While all three approaches could pass the tests, they may add options or change default behavior in ways the user never explicitly requested. We study this phenomenon with AfterSWE, a benchmark that measures how much a command-line interface changes when the user leaves the solution open. We count the options, subcommands, and arguments that agents add, and check whether existing commands still behave as before. Across 4,640 runs of eight systems on 116 open requests spanning 29 projects, we observe two or more detected interface changes in 26% of runs. For requests specifying a single change to the same commands (i.e., narrow requests), this rate drops to 0.5% across 1,840 runs. For a closer study, we select the 40 open requests that most frequently elicit multiple interface changes and have coding agents perform each task five times. Among patches that pass the project's tests, roughly 10% of patches from Claude Haiku 5.5, 25% from GPT-6.1 Sol, and 50% from Qwen3.8-Flash exhibit at least four detected interface changes.",
+      "fingerprint": "5b4468f6b66751109caa27af",
+      "author_abstract": "Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently across GPUs and CPUs, enabling flexible resource allocation and GPU sharing while expanding the deployment design space. Cetus characterizes execution strategies across ten MoE models and one dense model. Our measurements reveal that latency-optimal configurations can incur higher energy consumption and that independently optimizing tenant configurations can reduce system-wide efficiency. Across 580 deployment scenarios, Cetus compares conventional placement approaches and LLM-based agents under five levels of system knowledge, ranging from hardware and model specifications to comprehensive empirical measurements. GPU sharing reduces optimal power by at least 5\\% in 36\\% of power-minimizing multi-tenant scenarios. With hardware and model specifications alone, agents identify deployments within 5\\% of the reference power optimum in 50--63\\% of the 494 power-minimizing scenarios, compared with 39\\% for both the best heuristic and exact search under estimated costs. Selectively profiling four configurations increases the near-optimal rate to 70\\% at a median cost of 1.7 GPU-hours, matching or exceeding the performance of all agents without candidate-specific measurements.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.41689",
+      "metadata_record_url": "https://arxiv.org/abs/2612.45601",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-29T20:15:31+00:00"
+      "metadata_retrieved_at": "2026-12-30T06:56:40+00:00"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
@@ -352,13 +352,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-414b054362197340b77f3c",
+      "id": "rss-3a51dac993e3d0840b8ff4",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "title": "Counting Down to 2027: Two",
       "category": "科技",
-      "published_at": "2026-12-29T05:05:00+00:00",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -374,7 +374,7 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3321b49a90edd5eb1d1365d8",
+      "fingerprint": "61bc9fbb5e772440a8c52019",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
