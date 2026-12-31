@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-30T19:47:24+00:00",
+    "generated_at": "2026-12-31T06:58:45+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-fd1c50115ebbf170b14f13",
-      "source_id": "arxiv-robotics",
+      "id": "rss-e1200f4444a1e7d62fa8fe",
+      "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
       "category": "知識",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.45884",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.47202",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "d52d2fd4ae47ed2106ff0499"
+      "fingerprint": "bb7f2351ca945a2dceb41137"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -182,13 +182,13 @@
       "fingerprint": "d8ea962e98c1d4cfc2a63ef0"
     },
     {
-      "id": "rss-b399d951cfdba3ab12ca83",
+      "id": "rss-84d83d632e8a5e1002fd9e",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
       "category": "科技",
-      "published_at": "2026-12-30T19:21:39+00:00",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+      "published_at": "2026-12-31T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "82a1fc141b299a681e0d0963"
+      "fingerprint": "340455691ddd3dfd79b246a7"
     },
     {
-      "id": "rss-ee194be26e9fffa398b65a",
-      "source_id": "arxiv-ai",
+      "id": "rss-d10d695d935cb159a1148c",
+      "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
       "category": "知識",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.45601",
+      "published_at": "2026-12-31T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.47340",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "5b4468f6b66751109caa27af"
+      "fingerprint": "2e49458550dab65c4a8f8dbf"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
