@@ -1,15 +1,15 @@
 {
   "meta": {
     "version": "0.4.2",
-    "generated_at": "2026-12-31T20:02:55+00:00",
+    "generated_at": "2027-01-01T07:24:00+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "primary_metadata_enrichment_only",
     "candidate_count": 12,
     "publisher_count": 7,
     "m0_count": 10,
     "m0a_count": 2,
-    "fetched_in_run": 0,
-    "api_queries_this_run": 0,
+    "fetched_in_run": 2,
+    "api_queries_this_run": 1,
     "api_errors": [],
     "verified_claims": 0,
     "independently_confirmed_claims": 0,
@@ -27,13 +27,13 @@
   },
   "items": [
     {
-      "id": "rss-e1200f4444a1e7d62fa8fe",
+      "id": "rss-fd7f5c48fdb72ebe022980",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
       "category": "知識",
-      "published_at": "2026-12-31T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.47202",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.49431",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -49,14 +49,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "bb7f2351ca945a2dceb41137",
-      "author_abstract": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+      "fingerprint": "790dbacc85e5f0a9f05bc523",
+      "author_abstract": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.47202",
+      "metadata_record_url": "https://arxiv.org/abs/2612.49431",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-31T06:58:50+00:00"
+      "metadata_retrieved_at": "2027-01-01T07:24:00+00:00"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -204,13 +204,13 @@
       "original_document_verified": false
     },
     {
-      "id": "rss-6c5596e239b1292b26672f",
+      "id": "rss-1982679080b8dfe505c385",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "category": "科技",
-      "published_at": "2026-12-31T17:00:05+00:00",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "published_at": "2027-01-01T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -226,20 +226,20 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "ad1bbe6d575345e1e3998267",
+      "fingerprint": "1ed78b0109241fe6b3ddca38",
       "author_abstract": null,
       "metadata_read": false,
       "primary_source_kind": null,
       "original_document_verified": false
     },
     {
-      "id": "rss-d10d695d935cb159a1148c",
+      "id": "rss-fcdfe6e806376aa0830036",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+      "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
       "category": "知識",
-      "published_at": "2026-12-31T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.47340",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.49636",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0A",
@@ -255,14 +255,14 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2e49458550dab65c4a8f8dbf",
-      "author_abstract": "Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves four failure modes unresolved: constant source height and white tabletops yield zero height-sensitivity gradient or local stereo disparity information; regressing altered views onto uncoupled action targets collapses conditional action variance; independent Gaussian draws across overlapping chunks create seam discrepancies while standardized 6D rotation coordinates penalize redundant Gram-Schmidt directions; and persistent tracking bias contributes quadratically to pre-contact error covariance. We present HY-VLA-Geo, a source-only bimanual flow and control framework that keeps the VLM architecture unchanged. HY-VLA-Geo combines training-only metric 3D losses with minimum-perturbation stereo support-height transport, 10-step Euler trajectory distillation across tabletop appearance and verified 3D clutter, shared-noise cross-chunk alignment, and event-triggered pre-contact horizon switching. On the 50-task RoboTwin 2.0 Clean2Random benchmark (2,500 shared target states, no target-domain demonstrations), HY-VLA-Geo raises success from 66.40% for our aligned baseline (60.40% unaligned) to 79.08% (+12.68 pp, cluster 95% CI [+9.44, +16.24] pp, improving 42/50 tasks). Evaluated with a physical $\\mathrm{SE}(3)$ tool-sphere pose metric and shared-state pre-contact replays, the sampled trajectory draw accounts for 43.1% of outcome variance across all 300 states and 73.6% on history-matched forks.",
+      "fingerprint": "e45a3708f011bbe35b512b87",
+      "author_abstract": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-intervention framework isolating the scalar interaction between menu-shared and candidate-relative prediction errors with candidate actions and the remaining score fixed. Its Decompose-Intervene-Diagnose design separates these errors, applies deletion, reassignment, background substitution, transport, and residual-direction interventions, and measures ranking, selected physical cost, and harmful winner changes. On MetaWorld Push, predicted-endpoint scoring outperforms executed-endpoint scoring. On Pick Place, same-state transport achieves positive interaction fidelity and lower selected costs than baseline and wrong-state controls. Deletion or reassignment worsens selection; background substitution reverses the interaction's effect. Same-state transport partly retains interaction value without reproducing its ranking. A prespecified Reach test confirms JEPA's residual-direction contribution beyond matched energy (\\ensuremath{\\geq}0.5 mm). Frozen score summaries help predict harmful winner changes, though improvement over a constant predictor is model dependent. A separate planning-time reranker improves open-loop Push cost by 1.733-2.263 mm, but closed-loop gains (\\mbox{0.606-0.636~mm}) remain below the 1 mm practical threshold. These offline diagnostics show that score fidelity, action ranking, and selected physical cost require separate evaluation, and endpoint-replacement effects are task dependent.",
       "metadata_read": true,
       "primary_source_kind": "arxiv_author_submitted_abstract_metadata",
       "original_document_verified": false,
-      "metadata_record_url": "https://arxiv.org/abs/2612.47340",
+      "metadata_record_url": "https://arxiv.org/abs/2612.49636",
       "metadata_title_match": true,
-      "metadata_retrieved_at": "2026-12-31T06:58:50+00:00"
+      "metadata_retrieved_at": "2027-01-01T07:24:00+00:00"
     },
     {
       "id": "rss-0a11a822f06787a606c099",

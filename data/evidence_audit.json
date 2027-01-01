@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2026-12-31T20:02:51+00:00",
+    "generated_at": "2027-01-01T07:23:56+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -32,13 +32,13 @@
   },
   "items": [
     {
-      "id": "rss-e1200f4444a1e7d62fa8fe",
+      "id": "rss-fd7f5c48fdb72ebe022980",
       "source_id": "arxiv-ai",
       "publisher_id": "arxiv",
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
       "category": "知識",
-      "published_at": "2026-12-31T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.47202",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.49431",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -54,7 +54,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "bb7f2351ca945a2dceb41137"
+      "fingerprint": "790dbacc85e5f0a9f05bc523"
     },
     {
       "id": "rss-642deecb2050f049a71708",
@@ -182,13 +182,13 @@
       "fingerprint": "6ee46e2de8334bb9ca4a4ce9"
     },
     {
-      "id": "rss-6c5596e239b1292b26672f",
+      "id": "rss-1982679080b8dfe505c385",
       "source_id": "nasa-news",
       "publisher_id": "nasa",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "category": "科技",
-      "published_at": "2026-12-31T17:00:05+00:00",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa",
+      "published_at": "2027-01-01T05:05:00+00:00",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
       "source_role": "第一手航太科研機構",
       "evidence_kind": "航太與技術機構公開消息標題元資料",
       "evidence_level": "M0",
@@ -204,16 +204,16 @@
         "相關成果有無獨立測試或第三方研究？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "ad1bbe6d575345e1e3998267"
+      "fingerprint": "1ed78b0109241fe6b3ddca38"
     },
     {
-      "id": "rss-d10d695d935cb159a1148c",
+      "id": "rss-fcdfe6e806376aa0830036",
       "source_id": "arxiv-robotics",
       "publisher_id": "arxiv",
-      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+      "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
       "category": "知識",
-      "published_at": "2026-12-31T05:00:00+00:00",
-      "url": "https://arxiv.org/abs/2612.47340",
+      "published_at": "2027-01-01T05:00:00+00:00",
+      "url": "https://arxiv.org/abs/2612.49636",
       "source_role": "研究預印本儲存平台",
       "evidence_kind": "未確認同儕審查之預印本元資料",
       "evidence_level": "M0",
@@ -229,7 +229,7 @@
         "有沒有實際部署、效能基準及限制證據？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "2e49458550dab65c4a8f8dbf"
+      "fingerprint": "e45a3708f011bbe35b512b87"
     },
     {
       "id": "rss-0a11a822f06787a606c099",
