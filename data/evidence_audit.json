@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "0.4.1",
-    "generated_at": "2027-01-01T07:23:56+00:00",
+    "generated_at": "2027-01-01T20:12:19+00:00",
     "rights_scope": "descriptive_public_metadata_only",
     "status": "metadata_gap_audit_only",
     "candidate_count": 12,
@@ -107,13 +107,13 @@
       "fingerprint": "e25af996287bbcd635aa75d4"
     },
     {
-      "id": "rss-c79297a33965b0beeac124",
+      "id": "rss-38b519db8282b2012906ad",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+      "title": "EU-Indonesia trade and investment agreements start applying",
       "category": "政治",
-      "published_at": "2026-12-29T23:00:00+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+      "published_at": "2026-12-31T23:00:00+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -129,7 +129,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "3d3a284a4ce3deef6ae3c30a"
+      "fingerprint": "f80dbf087d4bd23edbadc16d"
     },
     {
       "id": "rss-8fae97a2f64f62a70a87a2",
@@ -282,13 +282,13 @@
       "fingerprint": "d0262878868b007b9b639cf6"
     },
     {
-      "id": "rss-71c06b73467554dd239b30",
+      "id": "rss-c79297a33965b0beeac124",
       "source_id": "eu-press",
       "publisher_id": "eu_commission",
-      "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+      "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
       "category": "政治",
       "published_at": "2026-12-29T23:00:00+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
       "source_role": "第一手歐盟政策公告機構",
       "evidence_kind": "歐盟政策官方發布標題元資料",
       "evidence_level": "M0",
@@ -304,7 +304,7 @@
         "是否有真正獨立的國際媒體或研究佐證？"
       ],
       "finding": "可以確認採集器收到該來源的公開標題元資料；主張內容與後續影響尚未驗證。",
-      "fingerprint": "f8839ea06e76628665ce0bb5"
+      "fingerprint": "3d3a284a4ce3deef6ae3c30a"
     },
     {
       "id": "rss-dc82b79dca9f9bc79abe84",
